@@ -1,0 +1,2509 @@
+{
+  "id": "t-187cb6b24f",
+  "title": "How to enjoy winter",
+  "collection": "BBC 6 Minute English",
+  "accent": "",
+  "filename": "t-187cb6b24f.mp3",
+  "original_filename": "How to enjoy winter.mp3",
+  "source_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptq316.mp3",
+  "duration": 411.69,
+  "model": "large-v3-turbo",
+  "device_used": "cuda (float16)",
+  "difficulty": {
+    "version": 2,
+    "cefr": "B2",
+    "score": 43.6,
+    "ielts_band": "6.0–6.5",
+    "wpm": 176.4,
+    "avg_sentence_words": 11.0,
+    "advanced_vocab_ratio": 4.8,
+    "lexical_diversity": 0.813,
+    "sentence_distribution": {
+      "A2": 44,
+      "B1": 40,
+      "B2": 12,
+      "C1": 1,
+      "C2": 0
+    },
+    "summary": "语速适中偏快（176 词/分），以日常高频词为主，整体约 B2（参考雅思 6.0–6.5）。"
+  },
+  "ads_analyzed": true,
+  "completed": false,
+  "completed_at": null,
+  "created_at": "2026-12-29T11:17:10.300660+00:00",
+  "updated_at": "2026-12-30T07:54:02.305787+00:00",
+  "sentences": [
+    {
+      "id": "s-0001-4bb3ed",
+      "start": 0.0,
+      "end": 0.4,
+      "text": "Hello.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0002-d467a9",
+      "start": 0.82,
+      "end": 4.5,
+      "text": "Welcome to 6 Minute English from BBC Learning English.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0003-ab1835",
+      "start": 4.74,
+      "end": 5.24,
+      "text": "I'm Beth.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0004-b6ba40",
+      "start": 5.42,
+      "end": 5.98,
+      "text": "And I'm Neil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0005-dadcc4",
+      "start": 6.38,
+      "end": 10.22,
+      "text": "Did you know that you can now watch a video version of this podcast to help you learn?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0006-35aeeb",
+      "start": 10.4,
+      "end": 13.02,
+      "text": "Find it at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0007-1f9412",
+      "start": 13.16,
+      "end": 13.76,
+      "text": "Hi Neil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0008-6774fd",
+      "start": 13.94,
+      "end": 14.34,
+      "text": "Hi Beth.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0009-243d58",
+      "start": 14.7,
+      "end": 19.48,
+      "text": "So, we are in the middle of winter right now, but do you prefer summer or winter?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0010-b03b5b",
+      "start": 19.82,
+      "end": 22.14,
+      "text": "I prefer summer, I have to say.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0011-40d402",
+      "start": 22.36,
+      "end": 25.72,
+      "text": "I like it when it's warm and I like it when it's sunny.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0012-2aca45",
+      "start": 25.72,
+      "end": 33.24,
+      "text": "And the winter is dark and cold and wet, but I'm trying to like winter more.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0013-5814d8",
+      "start": 33.62,
+      "end": 34.12,
+      "text": "Okay, good.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0014-94bc15",
+      "start": 34.32,
+      "end": 37.38,
+      "text": "I think there's lots of things to enjoy about winter, like hot chocolate.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0015-afdffa",
+      "start": 37.96,
+      "end": 41.88,
+      "text": "But many people find living through winter difficult, like you.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0016-24e480",
+      "start": 42.06,
+      "end": 44.74,
+      "text": "They can have a low mood and feel tired.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0017-215b0e",
+      "start": 45.04,
+      "end": 54.66,
+      "text": "Some people even experience seasonal affective disorder, also known as SAD, a mental health condition which makes them feel depressed during the winter months.",
+      "cefr": "C1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0018-c52856",
+      "start": 54.66,
+      "end": 60.1,
+      "text": "We're going to be talking about the impact of winter on today's episode of 6 Minute English.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0019-97a178",
+      "start": 60.14,
+      "end": 63.9,
+      "text": "And we'll be asking how can we enjoy the winter months?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0020-86892a",
+      "start": 66.85,
+      "end": 69.27,
+      "text": "Okay, let's start with our quiz question.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0021-cb6ae3",
+      "start": 69.75,
+      "end": 70.93,
+      "text": "True or false, Neil?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0022-5f0222",
+      "start": 71.19,
+      "end": 75.31,
+      "text": "Vitamin D is good for our bones, teeth and muscles.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0023-250d31",
+      "start": 75.85,
+      "end": 80.23,
+      "text": "Mmm, vitamin D. That's the one that comes from sunshine, isn't it?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0024-4cdc7f",
+      "start": 80.35,
+      "end": 81.73,
+      "text": "I'm going to say that's true.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0025-2e929a",
+      "start": 81.73,
+      "end": 85.41,
+      "text": "Okay, well, we will find out the answer later in the programme.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0026-dc4299",
+      "start": 85.61,
+      "end": 86.65,
+      "text": "And listen carefully.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0027-1eac36",
+      "start": 86.83,
+      "end": 88.11,
+      "text": "You might find out sooner.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0028-a72a6c",
+      "start": 88.43,
+      "end": 95.11,
+      "text": "So, Beth, lots of people feel a bit down in the winter, but I want to find out why that is.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0029-02dd3d",
+      "start": 95.33,
+      "end": 97.97,
+      "text": "Okay, well, experts don't know for sure.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0030-6a8b9b",
+      "start": 98.21,
+      "end": 102.01,
+      "text": "But one thing that seems to be important is the amount of light.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0031-05bc3b",
+      "start": 102.01,
+      "end": 107.21,
+      "text": "So, countries that are far from the equator get shorter days in the winter.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0032-b3c5e3",
+      "start": 107.43,
+      "end": 113.15,
+      "text": "That means they get less sunlight and therefore less vitamin D, which we get from exposure to the sun.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0033-bad0f6",
+      "start": 113.35,
+      "end": 117.71,
+      "text": "And vitamin D does help keep our bones, teeth and muscles healthy.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0034-5a3f76",
+      "start": 118.01,
+      "end": 122.31,
+      "text": "Many people take tablets to make sure they get enough vitamin D in the winter.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0035-25b8fb",
+      "start": 122.63,
+      "end": 127.71,
+      "text": "But getting through the winter is about more than just sunlight and vitamin D, isn't it?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0036-ea8204",
+      "start": 127.71,
+      "end": 136.15,
+      "text": "Well, one person who has learnt to love winter is Kari Leibovitz, health psychologist and author of the book, How to Winter.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0037-9bbe8b",
+      "start": 136.47,
+      "end": 140.51,
+      "text": "Here she is speaking to BBC Radio 4 programme, Winter Well.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0038-5cfafc",
+      "start": 140.91,
+      "end": 144.19,
+      "text": "I actually call myself a reformed winter hater.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0039-e10d1b",
+      "start": 144.39,
+      "end": 152.09,
+      "text": "I grew up in a really summer -centric beach town, you know, where everything that was fun that you love to do, you did in summer.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0040-e7dae6",
+      "start": 152.09,
+      "end": 156.93,
+      "text": "And winter was depressing and limiting and uncomfortable.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0041-08bb08",
+      "start": 157.93,
+      "end": 161.53,
+      "text": "Kari describes herself as a reformed winter hater.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0042-feaed6",
+      "start": 161.85,
+      "end": 167.85,
+      "text": "The adjective reformed means improved or changed because you don't do something you used to do anymore.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0043-d77202",
+      "start": 168.39,
+      "end": 171.53,
+      "text": "In this case, Kari is a reformed winter hater.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0044-4ef4b6",
+      "start": 171.87,
+      "end": 174.69,
+      "text": "She used to hate winter, but now she doesn't.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0045-f34465",
+      "start": 175.34,
+      "end": 178.54,
+      "text": "Kari grew up in a summer -centric beach town.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0046-3e72ab",
+      "start": 178.78,
+      "end": 182.64,
+      "text": "The suffix centric means focused on or centred around.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0047-2107b2",
+      "start": 182.94,
+      "end": 188.28,
+      "text": "So, growing up in a town that was more focused on summer, Kari found winter limiting.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0048-7e36d6",
+      "start": 188.48,
+      "end": 192.1,
+      "text": "If something is limiting, it stops you doing the things you want.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0049-f91c80",
+      "start": 192.26,
+      "end": 194.94,
+      "text": "So, Neil, this sounds quite similar to what you said.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0050-99f1dd",
+      "start": 195.0,
+      "end": 199.66,
+      "text": "You've been trying to enjoy winter more, even though you used to not like it.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0051-356ca4",
+      "start": 199.66,
+      "end": 201.04,
+      "text": "Yes, that's true.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0052-58132e",
+      "start": 201.64,
+      "end": 207.8,
+      "text": "So, Beth, I'm interested to know what other things people can do to make sure they stay healthy in winter and feel good.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0053-abc378",
+      "start": 207.94,
+      "end": 216.38,
+      "text": "OK, well, as part of her research, Kari visited countries that have more extreme winters than the UK, for example, Norway.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0054-6ff6fb",
+      "start": 216.58,
+      "end": 222.34,
+      "text": "And she observed that people there embrace winter, meaning they accept it enthusiastically.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0055-b85b68",
+      "start": 222.34,
+      "end": 231.66,
+      "text": "They do winter activities like skiing, but they also do cosy things like sitting around a fire and eating by candlelight.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0056-00947b",
+      "start": 232.26,
+      "end": 240.12,
+      "text": "Kari believes that part of the reason that people in the UK dislike winter is because they don't change their behaviour with the season.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0057-17cefa",
+      "start": 240.4,
+      "end": 244.78,
+      "text": "Here she is explaining more to BBC Radio 4 programme Winter Well.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0058-05c2a2",
+      "start": 245.0,
+      "end": 249.56,
+      "text": "There's this feeling like, yeah, we should tough it out, right?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0059-de6d38",
+      "start": 249.56,
+      "end": 253.3,
+      "text": "We have lights and electricity and schedules and calendars and demands.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0060-648d3e",
+      "start": 253.46,
+      "end": 258.4,
+      "text": "And there's no good reason why we shouldn't be able to be just as productive year round.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0061-022def",
+      "start": 258.6,
+      "end": 261.8,
+      "text": "But I think that that's a bit of a fallacy.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0062-486b67",
+      "start": 262.32,
+      "end": 270.1,
+      "text": "Every other living thing on Earth, plant or animal, changes its behaviour in winter and slows down in some way.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0063-b37573",
+      "start": 270.48,
+      "end": 274.7,
+      "text": "Kari observes that many people believe they should tough it out during winter.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0064-3ff374",
+      "start": 274.88,
+      "end": 278.66,
+      "text": "If you tough it out, you deal with something difficult without help.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0065-0ab4b0",
+      "start": 278.66,
+      "end": 284.28,
+      "text": "Often we feel we should be productive, meaning achieving lots of things all year round.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0066-9a8663",
+      "start": 284.46,
+      "end": 290.8,
+      "text": "But Kari thinks this is a fallacy, a belief that many people think is true but is actually incorrect.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0067-69e3cc",
+      "start": 291.14,
+      "end": 295.82,
+      "text": "And as Kari says, other plants and animals change their behaviour in winter.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0068-6061ae",
+      "start": 296.28,
+      "end": 302.3,
+      "text": "Trees often lose their leaves to save energy and animals like bears hibernate in the colder months.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0069-f96efe",
+      "start": 302.3,
+      "end": 303.32,
+      "text": "OK, Beth.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0070-25efdc",
+      "start": 303.46,
+      "end": 311.5,
+      "text": "So instead of always trying to pretend that the weather's good and we have lots of energy, it's actually better just to change our behaviour in the winter.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0071-206875",
+      "start": 311.94,
+      "end": 312.42,
+      "text": "Exactly.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0072-7040e1",
+      "start": 312.72,
+      "end": 312.82,
+      "text": "Yeah.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0073-c029e3",
+      "start": 313.06,
+      "end": 318.0,
+      "text": "Slowing down, enjoying the things that you can only do in winter, making sure we rest.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0074-89c401",
+      "start": 318.36,
+      "end": 320.04,
+      "text": "Kari thinks that all of these are helpful.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0075-f10944",
+      "start": 320.34,
+      "end": 321.12,
+      "text": "Good advice for you.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0076-82483f",
+      "start": 321.12,
+      "end": 322.72,
+      "text": "Yeah, I'm going to try these things.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0077-136b68",
+      "start": 322.9,
+      "end": 323.06,
+      "text": "OK.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0078-e86e31",
+      "start": 323.32,
+      "end": 326.74,
+      "text": "OK, Neil, I think it's time for the answer to our quiz question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0079-1a87b9",
+      "start": 326.94,
+      "end": 329.06,
+      "text": "I asked you true or false.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0080-0dc7d7",
+      "start": 329.24,
+      "end": 332.24,
+      "text": "Vitamin D is good for our bones, muscles and teeth.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0081-617c5e",
+      "start": 332.48,
+      "end": 334.7,
+      "text": "And I said that that is true.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0082-922c34",
+      "start": 335.22,
+      "end": 336.48,
+      "text": "And it is true.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0083-503aa8",
+      "start": 336.48,
+      "end": 337.16,
+      "text": "Well done.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0084-c0de93",
+      "start": 337.16,
+      "end": 338.74,
+      "text": "We heard that answer in the programme.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0085-f148b6",
+      "start": 338.74,
+      "end": 348.66,
+      "text": "OK, let's recap the vocabulary we learnt in this programme, starting with reformed, meaning improved because you no longer do something you used to do.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0086-d9d934",
+      "start": 348.8,
+      "end": 352.28,
+      "text": "The suffix centric means focused on or centred around.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0087-ca220f",
+      "start": 352.52,
+      "end": 356.38,
+      "text": "If something is limiting, it stops you doing everything you want.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0088-2f9987",
+      "start": 356.56,
+      "end": 360.92,
+      "text": "The phrase tough it out means deal with a difficult situation without help.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0089-aacd57",
+      "start": 361.14,
+      "end": 364.4,
+      "text": "If someone is productive, they achieve lots of things.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0090-f8d27c",
+      "start": 364.4,
+      "end": 368.2,
+      "text": "And a fallacy is a belief that many people think is true.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0091-97dc35",
+      "start": 368.2,
+      "end": 369.46,
+      "text": "It's actually incorrect.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0092-25fc4f",
+      "start": 369.82,
+      "end": 374.66,
+      "text": "And it's time to test what you have learnt in this episode with the worksheets on our website.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0093-9ac7bb",
+      "start": 374.92,
+      "end": 377.72,
+      "text": "Go to bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0094-8d0673",
+      "start": 378.2,
+      "end": 383.9,
+      "text": "And you can also sign up for an email newsletter so you never miss another one of our programmes.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0095-ae41fd",
+      "start": 383.9,
+      "end": 386.42,
+      "text": "You can find the link underneath this video.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0096-1ccb8f",
+      "start": 386.66,
+      "end": 387.34,
+      "text": "Bye for now.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0097-751aed",
+      "start": 387.54,
+      "end": 387.8,
+      "text": "Goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0098-34768a",
+      "start": 389.69,
+      "end": 391.13,
+      "text": "Got another six minutes?",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0099-f87249",
+      "start": 391.25,
+      "end": 393.99,
+      "text": "We have lots more to help you with your English.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0100-019235",
+      "start": 393.99,
+      "end": 398.63,
+      "text": "Try Real Easy English to learn from natural English conversations.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0101-800703",
+      "start": 398.97,
+      "end": 403.11,
+      "text": "Or learn some English from the biggest news stories from around the world.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0102-79a40f",
+      "start": 403.35,
+      "end": 407.79,
+      "text": "Search BBC Learning English in your podcast app to find our other programmes.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0103-eb3ccf",
+      "start": 408.01,
+      "end": 411.47,
+      "text": "Or find much more at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    }
+  ]
+}

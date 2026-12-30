@@ -1,0 +1,230 @@
+{
+  "rubric": {
+    "track_id": "t-1fa3425b88",
+    "track_title": "What makes a good gift?",
+    "engine": "pro",
+    "topic_zh": "送礼心理学：送礼两大目标、哈佛婚礼礼物研究揭示的「清单 vs 惊喜」认知错位，以及体验类礼物为何比实物更能增进感情",
+    "recommended_words_min": 70,
+    "recommended_words_max": 160,
+    "key_points": [
+      {
+        "id": "kp-1",
+        "order": 1,
+        "title_zh": "节目引入与送礼的两大核心目标",
+        "cue_zh": "提到送礼有两个主要目标：让对方开心，以及巩固彼此之间的关系。",
+        "cue_en": "Gift-giving has two main goals: making the person happy and strengthening the relationship.",
+        "keyword_groups": [
+          [
+            "happy",
+            "happiness",
+            "joy",
+            "goals",
+            "reasons"
+          ],
+          [
+            "strengthen",
+            "relationship",
+            "bond",
+            "surprise",
+            "list"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0023-611422",
+          "s-0024-480f38",
+          "s-0034-e02adb",
+          "s-0035-07669d",
+          "s-0036-070579"
+        ],
+        "evidence_start": 84.42,
+        "evidence_end": 153.04
+      },
+      {
+        "id": "kp-2",
+        "order": 2,
+        "title_zh": "哈佛学者 Francesca Gino 的婚礼礼物研究",
+        "cue_zh": "提及哈佛商学院学者 Francesca Gino 调查了新婚夫妇（收礼者）与婚礼宾客（送礼者）。",
+        "cue_en": "Harvard researcher Francesca Gino studied wedding gifts, surveying couples and guests.",
+        "keyword_groups": [
+          [
+            "francesca",
+            "harvard",
+            "research",
+            "study",
+            "gino"
+          ],
+          [
+            "wedding",
+            "married couples",
+            "couples",
+            "guests",
+            "givers"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0041-72690f",
+          "s-0042-98cc27",
+          "s-0043-0e0227"
+        ],
+        "evidence_start": 177.34,
+        "evidence_end": 199.12
+      },
+      {
+        "id": "kp-3",
+        "order": 3,
+        "title_zh": "认知错位：收礼者偏爱清单礼物而非惊喜",
+        "cue_zh": "说明送礼者误以为不请自来的惊喜更贴心，但收礼者强烈偏好心愿单上自己要求的礼物。",
+        "cue_en": "Givers wrongly thought unsolicited gifts were more thoughtful, while recipients preferred wish-list items.",
+        "keyword_groups": [
+          [
+            "recipients",
+            "wish list",
+            "registry",
+            "asked for",
+            "requested",
+            "list"
+          ],
+          [
+            "unsolicited",
+            "surprise",
+            "thoughtful",
+            "considerate",
+            "wrongly",
+            "givers",
+            "less appreciated"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0044-2d806c",
+          "s-0045-b26895",
+          "s-0049-c2f5e9"
+        ],
+        "evidence_start": 199.62,
+        "evidence_end": 247.94
+      },
+      {
+        "id": "kp-4",
+        "order": 4,
+        "title_zh": "体验类礼物比实物更能带来快乐并巩固感情",
+        "cue_zh": "举例音乐会或博物馆门票等体验礼物，对比袜子等实物，能建立更紧密的情感纽带。",
+        "cue_en": "Experiences like concert tickets build a stronger bond than material gifts such as socks.",
+        "keyword_groups": [
+          [
+            "experiences",
+            "experience",
+            "concert",
+            "museums",
+            "tickets"
+          ],
+          [
+            "material",
+            "objects",
+            "physical",
+            "socks",
+            "bond",
+            "stronger",
+            "happier"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0053-df7dfd",
+          "s-0057-d9e36d",
+          "s-0059-a7eef5"
+        ],
+        "evidence_start": 262.58,
+        "evidence_end": 336.57
+      },
+      {
+        "id": "kp-5",
+        "order": 5,
+        "title_zh": "体验难以包装导致常买实物，及问答揭晓",
+        "cue_zh": "提到主持人 Tim Harford 指出体验很难包装，因此人们常买不需要的实物；最终确认人们更爱体验。",
+        "cue_en": "It is difficult to wrap an experience, so people buy unwanted objects even though experiences are preferred.",
+        "keyword_groups": [
+          [
+            "wrap",
+            "wrapping",
+            "paper",
+            "package",
+            "difficult to wrap",
+            "unwanted"
+          ],
+          [
+            "false",
+            "experiences",
+            "tim harford",
+            "prefer"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0055-5e3103",
+          "s-0060-92c419",
+          "s-0069-734a04",
+          "s-0070-ad7bb1"
+        ],
+        "evidence_start": 302.68,
+        "evidence_end": 385.25
+      }
+    ],
+    "target_vocab": [
+      {
+        "term": "recipient",
+        "meaning_zh": "收礼者；接受者",
+        "variants": [
+          "recipient",
+          "recipients"
+        ]
+      },
+      {
+        "term": "unsolicited",
+        "meaning_zh": "未主动请求的；不请自来的",
+        "variants": [
+          "unsolicited"
+        ]
+      },
+      {
+        "term": "wish list",
+        "meaning_zh": "心愿单；礼物清单",
+        "variants": [
+          "wish list",
+          "wishlist",
+          "registry"
+        ]
+      },
+      {
+        "term": "bond",
+        "meaning_zh": "紧密关系；情感纽带",
+        "variants": [
+          "bond",
+          "bonds"
+        ]
+      },
+      {
+        "term": "material",
+        "meaning_zh": "实物的；物质的",
+        "variants": [
+          "material"
+        ]
+      },
+      {
+        "term": "wrap",
+        "meaning_zh": "包装；包裹（礼物）",
+        "variants": [
+          "wrap",
+          "wrapped",
+          "wrapping"
+        ]
+      }
+    ],
+    "model_summary_en": "This episode examines the psychology of choosing a good gift. Researchers note that gift-giving has two main goals: making the other person happy and strengthening our relationship with them. However, a Harvard study by Francesca Gino on wedding gifts revealed a common mismatch between givers and recipients. While givers wrongly assumed that unsolicited surprises not on the couple's wish list would appear more thoughtful, recipients actually strongly preferred gifts they had explicitly requested. In addition, the type of present matters: experiences such as concert or museum tickets create a stronger emotional bond than material gifts like socks. Nevertheless, as host Tim Harford observes, it is difficult to wrap an experience in paper, so people often end up giving unwanted physical objects instead—even though recipients clearly prefer experiences.",
+    "model_summary_zh": "本期节目探讨了送出好礼物的心理学。研究者指出，送礼有两个主要目标：让对方开心以及增进彼此的关系。然而哈佛学者 Francesca Gino 的婚礼礼物研究揭示了送礼者与收礼者之间的错位：送礼者误以为不在心愿单上的不请自来惊喜更显得体贴，但收礼者其实明显更偏好自己清单上要求过的礼物。此外，礼物类型同样重要——比起袜子等实物礼物，音乐会或博物馆门票等体验更能建立紧密的情感纽带。不过主持人 Tim Harford 也指出，因为体验很难用包装纸包起来，人们往往还是买不需要的实物代替，尽管大家其实更偏爱体验。",
+    "created_at": "2026-12-30T07:50:00+00:00"
+  },
+  "last_result": null,
+  "history_count": 0
+}

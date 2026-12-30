@@ -1,0 +1,362 @@
+{
+  "paper": {
+    "id": "exam-ghost02pro",
+    "track_id": "t-2f48c83de1",
+    "track_title": "Is ignoring someone ever OK?",
+    "is_bbc_six_min": true,
+    "engine": "llm",
+    "model_used": "Antigravity Pro 每日自动出题",
+    "source_cefr": "B2",
+    "source_ielts_band": "6.0–6.5",
+    "difficulty_tier": "exam_hard",
+    "target_ielts_band": "7.0–7.5",
+    "prep_seconds": 30,
+    "recommended_speed": 1.0,
+    "total_questions": 10,
+    "created_at": "2026-12-29T11:50:00+00:00",
+    "sections": [
+      {
+        "id": "sec-completion",
+        "title": "Questions 1–4 · Note Completion",
+        "type": "completion",
+        "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-1",
+            "number": 1,
+            "type": "completion",
+            "prompt": "Although especially frequent on dating platforms and in romantic relationships, ghosting can also occur among ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "friends"
+            ],
+            "evidence_sentence_ids": [
+              "s-0011-4e1f2c"
+            ],
+            "evidence_start": 32.68,
+            "evidence_end": 40.28,
+            "synonym_map": [
+              "particularly common → especially frequent",
+              "dating apps → dating platforms"
+            ],
+            "distractor_note": "注意复数 -s；不要漏掉后面的扩展人群 friends。",
+            "explanation_zh": "原声指出除了约会软件和恋爱关系，朋友（friends）之间也可能发生冷暴力失联。"
+          },
+          {
+            "id": "q-2",
+            "number": 2,
+            "type": "completion",
+            "prompt": "Researchers note that ghosting causes distress partly because there is no explicit ________ beforehand, leaving victims unsure if a reply will ever arrive.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "argument",
+              "disagreement"
+            ],
+            "evidence_sentence_ids": [
+              "s-0020-6e909f"
+            ],
+            "evidence_start": 97.63,
+            "evidence_end": 109.41,
+            "synonym_map": [
+              "no big → no explicit",
+              "response → reply"
+            ],
+            "distractor_note": "原声并列提到 argument or disagreement，填任一原词均判对。",
+            "explanation_zh": "原声解释由于没有发生明显争吵（argument / disagreement），对方突然不回消息让人充满不确定感。"
+          },
+          {
+            "id": "q-3",
+            "number": 3,
+            "type": "completion",
+            "prompt": "Listener Steph was abruptly cut off by a couple who had previously assisted her in adjusting to a different ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "country"
+            ],
+            "evidence_sentence_ids": [
+              "s-0023-05a861"
+            ],
+            "evidence_start": 120.65,
+            "evidence_end": 124.97,
+            "synonym_map": [
+              "suddenly stopped talking to → abruptly cut off",
+              "helped me settle into → assisted her in adjusting to",
+              "new → different"
+            ],
+            "distractor_note": "不要误填下一句中的 space。",
+            "explanation_zh": "听众 Steph 曾得到一对夫妇帮助适应新国家（country），却突然被对方断联。"
+          },
+          {
+            "id": "q-4",
+            "number": 4,
+            "type": "completion",
+            "prompt": "Following the sudden silence, Steph experienced shame and felt emotionally ________ and unprotected.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "exposed"
+            ],
+            "evidence_sentence_ids": [
+              "s-0025-01f507",
+              "s-0027-810d17"
+            ],
+            "evidence_start": 129.41,
+            "evidence_end": 147.57,
+            "synonym_map": [
+              "vulnerable → unprotected"
+            ],
+            "distractor_note": "原句连说 shame, exposed, rubbish，题干已给出 shame，需定位 exposed。",
+            "explanation_zh": "Steph 形容自己感到羞耻、脆弱无助（exposed），原声进一步解释其意为 unprotected or vulnerable。"
+          }
+        ]
+      },
+      {
+        "id": "sec-mcq",
+        "title": "Questions 5–7 · Multiple Choice",
+        "type": "mcq_single",
+        "instruction": "Choose the correct letter, A, B, C or D. For Question 7, choose TWO letters, A–E.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-5",
+            "number": 5,
+            "type": "mcq_single",
+            "prompt": "How does Steph currently view the incident with the couple?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "She eventually received an apology that explained their silence."
+              },
+              {
+                "label": "B",
+                "text": "She has completely forgotten how the experience made her feel."
+              },
+              {
+                "label": "C",
+                "text": "She accepts it as something that happens in life, yet it still lingers emotionally."
+              },
+              {
+                "label": "D",
+                "text": "She blames herself for starting a serious disagreement with them."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0026-fa1d23",
+              "s-0028-4bae45",
+              "s-0031-ba3b0a"
+            ],
+            "evidence_start": 133.03,
+            "evidence_end": 174.55,
+            "synonym_map": [
+              "put it down to life happening → accepts it as something that happens in life",
+              "sticks with me / still upsets her → still lingers emotionally"
+            ],
+            "distractor_note": "原声明确说 Steph never got any answers（排除 A），且虽归因于人生常态但至今难忘（sticks with her）。",
+            "explanation_zh": "Steph 把此事归因于生活常态，但强调多年后依然挥之不去，故选 C。"
+          },
+          {
+            "id": "q-6",
+            "number": 6,
+            "type": "mcq_single",
+            "prompt": "According to researcher Jilly Friedman, why might some people regard ghosting as a 'safer' strategy?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "It prevents them from facing an angry emotional or physical outburst."
+              },
+              {
+                "label": "B",
+                "text": "It guarantees the other person will recover much faster afterwards."
+              },
+              {
+                "label": "C",
+                "text": "It is strongly encouraged by modern dating app safety guidelines."
+              },
+              {
+                "label": "D",
+                "text": "It helps both sides maintain a polite long-term friendship."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "A"
+            ],
+            "evidence_sentence_ids": [
+              "s-0039-65ed83",
+              "s-0040-7ed931",
+              "s-0041-753af9"
+            ],
+            "evidence_start": 218.25,
+            "evidence_end": 237.15,
+            "synonym_map": [
+              "lash out at you emotionally or physically → an angry emotional or physical outburst",
+              "not putting yourself directly in their path → prevents them from facing"
+            ],
+            "distractor_note": "B 项把后文直接拒绝恢复更快张冠李戴到了 ghosting 上。",
+            "explanation_zh": "Jilly 指出担心对方情绪或肢体爆发（lash out）时，保持距离失联显得更安全，故选 A。"
+          },
+          {
+            "id": "q-7",
+            "number": 7,
+            "type": "mcq_multi",
+            "prompt": "Which TWO findings are confirmed towards the end of the episode?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Being ghosted is most prevalent after one or two initial dates."
+              },
+              {
+                "label": "B",
+                "text": "People generally bounce back faster from open rejection than from being ghosted."
+              },
+              {
+                "label": "C",
+                "text": "A quarter of surveyed respondents experienced ghosting prior to a first date."
+              },
+              {
+                "label": "D",
+                "text": "Jilly Friedman concludes that ghosting is usually the kindest way to end contact."
+              },
+              {
+                "label": "E",
+                "text": "The emotional impact of direct rejection lasts longer than that of ghosting."
+              }
+            ],
+            "select_count": 2,
+            "correct_answers": [
+              "B",
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0050-fe1586",
+              "s-0053-fd7d25",
+              "s-0059-379f25"
+            ],
+            "evidence_start": 276.61,
+            "evidence_end": 323.33,
+            "synonym_map": [
+              "recover more quickly → bounce back faster",
+              "directly rejected → open rejection",
+              "25% → a quarter",
+              "before the first date → prior to a first date"
+            ],
+            "distractor_note": "高能双陷阱：A 项是 Phil 猜错的答案（被 Becca 喊 Wrong! 否决）；E 项把 ghosting 的影响更持久（linger）反说了。",
+            "explanation_zh": "原声证实直接被拒绝比被冷暴力失联恢复更快（B），且 25% 的人在第一次约会前就遭遇过 ghosting（C）。"
+          }
+        ]
+      },
+      {
+        "id": "sec-matching",
+        "title": "Questions 8–10 · Matching",
+        "type": "matching",
+        "instruction": "Which description (A–E) best matches each expression below? Write the correct letter, A–E.",
+        "shared_options": [
+          {
+            "label": "A",
+            "text": "Directly confronting someone even when it may invite hostility"
+          },
+          {
+            "label": "B",
+            "text": "Explaining an event by attributing it to a specific cause"
+          },
+          {
+            "label": "C",
+            "text": "Reacting suddenly with anger, either verbally or physically"
+          },
+          {
+            "label": "D",
+            "text": "Apologising sincerely after missing a friend's message by mistake"
+          },
+          {
+            "label": "E",
+            "text": "Continuing to recall an event while still feeling affected by it"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q-8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "Put something down to",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0062-52eeef"
+            ],
+            "evidence_start": 338.21,
+            "evidence_end": 345.39,
+            "synonym_map": [
+              "think something is caused or explained by → attributing it to a specific cause"
+            ],
+            "distractor_note": "E 项对应的是前一句的 sticks with you，是真实出现在音频里的强干扰项！",
+            "explanation_zh": "原声解释 put something down to 指把某事归因于特定原因，对应 B。"
+          },
+          {
+            "id": "q-9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "Lash out",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0064-2ad0fc"
+            ],
+            "evidence_start": 351.25,
+            "evidence_end": 353.85,
+            "synonym_map": [
+              "react with anger / violently → reacting suddenly with anger"
+            ],
+            "distractor_note": "注意不要与 A（正面冲突）混淆。",
+            "explanation_zh": "原声解释 to lash out 指愤怒爆发或激烈反击，对应 C。"
+          },
+          {
+            "id": "q-10",
+            "number": 10,
+            "type": "matching",
+            "prompt": "In someone's path",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "A"
+            ],
+            "evidence_sentence_ids": [
+              "s-0065-4df47a"
+            ],
+            "evidence_start": 354.51,
+            "evidence_end": 358.87,
+            "synonym_map": [
+              "confront them → directly confronting someone"
+            ],
+            "distractor_note": "D 项为音频开头误漏消息的无关干扰。",
+            "explanation_zh": "原声解释 in someone's path 在此处意为正面面对/对抗对方，对应 A。"
+          }
+        ]
+      }
+    ]
+  },
+  "last_submission": null
+}

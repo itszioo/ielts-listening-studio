@@ -1,0 +1,367 @@
+{
+  "paper": {
+    "id": "exam-winter4pro",
+    "track_id": "t-187cb6b24f",
+    "track_title": "How to enjoy winter",
+    "is_bbc_six_min": true,
+    "engine": "llm",
+    "model_used": "Antigravity Pro 精编真题",
+    "source_cefr": "B2",
+    "source_ielts_band": "6.0–6.5",
+    "difficulty_tier": "exam_hard",
+    "target_ielts_band": "7.0–7.5",
+    "prep_seconds": 30,
+    "recommended_speed": 1.0,
+    "total_questions": 10,
+    "created_at": "2026-12-30T03:00:00+00:00",
+    "sections": [
+      {
+        "id": "sec-completion",
+        "title": "Questions 1–4 · Note Completion",
+        "type": "completion",
+        "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-1",
+            "number": 1,
+            "type": "completion",
+            "prompt": "Certain individuals develop seasonal affective disorder (SAD), a psychological condition causing them to feel ________ throughout winter.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "depressed"
+            ],
+            "evidence_sentence_ids": [
+              "s-0017-215b0e"
+            ],
+            "evidence_start": 45.04,
+            "evidence_end": 54.66,
+            "synonym_map": [
+              "some people → certain individuals",
+              "experience → develop",
+              "mental health condition → psychological condition"
+            ],
+            "distractor_note": "前一句出现 low mood 和 tired 作为一般表现，本题定位 SAD 导致的特定情绪 depressed。",
+            "explanation_zh": "原声解释季节性情感障碍（SAD）是一种心理健康状况，会使人在冬季感到抑郁（depressed）。"
+          },
+          {
+            "id": "q-2",
+            "number": 2,
+            "type": "completion",
+            "prompt": "Nations located a long distance from the ________ experience reduced daylight hours during the winter season.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "equator"
+            ],
+            "evidence_sentence_ids": [
+              "s-0031-05bc3b"
+            ],
+            "evidence_start": 102.01,
+            "evidence_end": 107.21,
+            "synonym_map": [
+              "countries → nations",
+              "far from → located a long distance from",
+              "shorter days → reduced daylight hours"
+            ],
+            "distractor_note": "注意拼写 equator；不要误填前一句的 light 或后一句的 sunlight。",
+            "explanation_zh": "原声指出远离赤道（equator）的国家冬季白昼更短、日照更少。"
+          },
+          {
+            "id": "q-3",
+            "number": 3,
+            "type": "completion",
+            "prompt": "To ensure sufficient vitamin D levels in winter, numerous people consume ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "tablets"
+            ],
+            "evidence_sentence_ids": [
+              "s-0034-5a3f76"
+            ],
+            "evidence_start": 118.01,
+            "evidence_end": 122.31,
+            "synonym_map": [
+              "make sure → ensure",
+              "enough → sufficient",
+              "many people → numerous people",
+              "take → consume"
+            ],
+            "distractor_note": "注意复数 -s（tablets）；不要把前面提到的 bones / teeth / muscles 填进空里。",
+            "explanation_zh": "原声提到许多人在冬季会服用维生素 D 片剂（tablets）来确保摄入充足。"
+          },
+          {
+            "id": "q-4",
+            "number": 4,
+            "type": "completion",
+            "prompt": "Kari Leibovitz, a health ________ who wrote the book How to Winter, discovered how to appreciate the cold season.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "psychologist"
+            ],
+            "evidence_sentence_ids": [
+              "s-0036-ea8204"
+            ],
+            "evidence_start": 127.71,
+            "evidence_end": 136.15,
+            "synonym_map": [
+              "author of the book → who wrote the book",
+              "learnt to love → discovered how to appreciate"
+            ],
+            "distractor_note": "注意学术高频词拼写 psychologist（含不发音的 p 和 ch）。",
+            "explanation_zh": "原声介绍 Kari Leibovitz 是一位健康心理学家（health psychologist），也是《How to Winter》的作者。"
+          }
+        ]
+      },
+      {
+        "id": "sec-mcq",
+        "title": "Questions 5–7 · Multiple Choice",
+        "type": "mcq_single",
+        "instruction": "Choose the correct letter, A, B, C or D. For Question 7, choose TWO letters, A–E.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-5",
+            "number": 5,
+            "type": "mcq_single",
+            "prompt": "Why did Kari Leibovitz previously dislike winter?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Her hometown experienced far more extreme winter weather than Norway."
+              },
+              {
+                "label": "B",
+                "text": "She spent her childhood in a coastal town where enjoyable activities revolved around summer."
+              },
+              {
+                "label": "C",
+                "text": "She suffered from a severe vitamin D deficiency while living near the beach."
+              },
+              {
+                "label": "D",
+                "text": "Her career as a psychologist prevented her from taking holidays during cold months."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0038-5cfafc",
+              "s-0039-e10d1b",
+              "s-0040-e7dae6"
+            ],
+            "evidence_start": 140.91,
+            "evidence_end": 156.93,
+            "synonym_map": [
+              "summer-centric beach town → coastal town where enjoyable activities revolved around summer",
+              "reformed winter hater → previously dislike winter"
+            ],
+            "distractor_note": "A 项把后文才提到的挪威极端冬季张冠李戴到了 Kari 的家乡；C 项将前文的维生素 D 混入。",
+            "explanation_zh": "Kari 解释自己成长于以夏季为中心的海滨小镇，所有有趣活动都在夏天进行，因此过去觉得冬天既压抑又受限，故选 B。"
+          },
+          {
+            "id": "q-6",
+            "number": 6,
+            "type": "mcq_single",
+            "prompt": "What contrast does Kari draw between people in Norway and those in the UK?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Norwegian residents avoid outdoor sports in winter and stay indoors by candlelight."
+              },
+              {
+                "label": "B",
+                "text": "British winters are significantly harsher, making seasonal enjoyment impossible."
+              },
+              {
+                "label": "C",
+                "text": "People in Norway actively welcome winter with seasonal habits, whereas people in the UK fail to adapt their routines."
+              },
+              {
+                "label": "D",
+                "text": "People in the UK spend more time skiing than those living in countries with extreme winters."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0053-abc378",
+              "s-0054-6ff6fb",
+              "s-0055-b85b68",
+              "s-0056-00947b"
+            ],
+            "evidence_start": 207.94,
+            "evidence_end": 240.12,
+            "synonym_map": [
+              "embrace winter → actively welcome winter",
+              "don't change their behaviour with the season → fail to adapt their routines"
+            ],
+            "distractor_note": "A 项以偏概全，原声提到挪威人既滑雪（outdoor）也围炉烛光晚餐（cosy）；B 项把挪威比英国冬季更极端说反了。",
+            "explanation_zh": "Kari 观察到挪威人热情拥抱冬季并开展应季活动，而英国人讨厌冬天部分原因是没有随季节调整行为习惯，故选 C。"
+          },
+          {
+            "id": "q-7",
+            "number": 7,
+            "type": "mcq_multi",
+            "prompt": "Which TWO arguments about winter are supported by Kari and the presenters?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Modern lighting and schedules mean humans ought to keep identical productivity all year."
+              },
+              {
+                "label": "B",
+                "text": "Expecting constant year-round productivity is a mistaken assumption."
+              },
+              {
+                "label": "C",
+                "text": "Humans are the only species that naturally slows down when temperatures drop."
+              },
+              {
+                "label": "D",
+                "text": "Deliberately resting and enjoying winter-only activities can improve seasonal wellbeing."
+              },
+              {
+                "label": "E",
+                "text": "Vitamin D plays no proven role in maintaining healthy muscles and bones."
+              }
+            ],
+            "select_count": 2,
+            "correct_answers": [
+              "B",
+              "D"
+            ],
+            "evidence_sentence_ids": [
+              "s-0060-648d3e",
+              "s-0061-022def",
+              "s-0062-486b67",
+              "s-0068-6061ae",
+              "s-0073-c029e3"
+            ],
+            "evidence_start": 253.46,
+            "evidence_end": 318.0,
+            "synonym_map": [
+              "a bit of a fallacy → a mistaken assumption",
+              "just as productive year round → constant year-round productivity",
+              "slowing down ... making sure we rest → deliberately resting"
+            ],
+            "distractor_note": "高能陷阱：A 项是 Kari 明确反驳的错误观念（fallacy）；C 项与原声“地球上其他所有动植物都会放慢节奏”相反；E 项与结尾揭晓的 True 相反。",
+            "explanation_zh": "Kari 指出要求全年保持同等高产是一种谬误（B），并建议顺应冬季放慢脚步、保证休息并享受冬季独有的乐趣（D）。"
+          }
+        ]
+      },
+      {
+        "id": "sec-matching",
+        "title": "Questions 8–10 · Matching",
+        "type": "matching",
+        "instruction": "Which description (A–E) best matches each expression below? Write the correct letter, A–E.",
+        "shared_options": [
+          {
+            "label": "A",
+            "text": "Having changed for the better by giving up a past habit or attitude"
+          },
+          {
+            "label": "B",
+            "text": "Preventing you from doing all the things you would like to do"
+          },
+          {
+            "label": "C",
+            "text": "Enduring a challenging situation on your own without seeking support"
+          },
+          {
+            "label": "D",
+            "text": "A widespread notion that many people accept as fact despite being untrue"
+          },
+          {
+            "label": "E",
+            "text": "Focusing primarily on or being organised around a particular theme"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q-8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "Reformed",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "A"
+            ],
+            "evidence_sentence_ids": [
+              "s-0085-f148b6"
+            ],
+            "evidence_start": 338.74,
+            "evidence_end": 348.66,
+            "synonym_map": [
+              "improved because you no longer do something you used to do → changed for the better by giving up a past habit or attitude"
+            ],
+            "distractor_note": "五个选项全部来自本集词汇回顾，需精准听清每个词的英文释义。",
+            "explanation_zh": "原声总结 reformed 指因不再做过去做的事而变得更好或改变，对应 A。"
+          },
+          {
+            "id": "q-9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "Tough it out",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0088-2f9987"
+            ],
+            "evidence_start": 356.56,
+            "evidence_end": 360.92,
+            "synonym_map": [
+              "deal with a difficult situation without help → enduring a challenging situation on your own without seeking support"
+            ],
+            "distractor_note": "B 项对应前一句的 limiting，E 项对应 suffix -centric，注意不要串位。",
+            "explanation_zh": "原声总结 tough it out 指在没有帮助的情况下硬扛困难局面，对应 C。"
+          },
+          {
+            "id": "q-10",
+            "number": 10,
+            "type": "matching",
+            "prompt": "Fallacy",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "D"
+            ],
+            "evidence_sentence_ids": [
+              "s-0090-f8d27c",
+              "s-0091-97dc35"
+            ],
+            "evidence_start": 364.4,
+            "evidence_end": 369.46,
+            "synonym_map": [
+              "a belief that many people think is true ... actually incorrect → a widespread notion that many people accept as fact despite being untrue"
+            ],
+            "distractor_note": "注意紧跟在 productive 之后的最后一词 fallacy。",
+            "explanation_zh": "原声总结 fallacy 指许多人信以为真但实际上错误的观念，对应 D。"
+          }
+        ]
+      }
+    ]
+  },
+  "last_submission": null
+}

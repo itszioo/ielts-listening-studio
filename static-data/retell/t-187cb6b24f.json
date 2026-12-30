@@ -1,0 +1,240 @@
+{
+  "rubric": {
+    "track_id": "t-187cb6b24f",
+    "track_title": "How to enjoy winter",
+    "engine": "pro",
+    "topic_zh": "冬季情绪低落与季节性情感障碍（SAD）、光照与维生素 D 的作用，以及心理学家 Kari Leibovitz 提出的顺应季节、拥抱冬季的方法",
+    "recommended_words_min": 70,
+    "recommended_words_max": 160,
+    "key_points": [
+      {
+        "id": "kp-1",
+        "order": 1,
+        "title_zh": "冬季情绪低落与季节性情感障碍（SAD）",
+        "cue_zh": "说明很多人冬季感到精力不足、情绪低落，甚至患上季节性情感障碍（SAD）。",
+        "cue_en": "Winter affects mood: many people feel tired or depressed, and some experience SAD.",
+        "keyword_groups": [
+          [
+            "winter",
+            "cold",
+            "dark",
+            "colder"
+          ],
+          [
+            "low mood",
+            "tired",
+            "depressed",
+            "sad",
+            "seasonal affective disorder",
+            "difficult",
+            "down"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0015-afdffa",
+          "s-0016-24e480",
+          "s-0017-215b0e"
+        ],
+        "evidence_start": 37.96,
+        "evidence_end": 54.66
+      },
+      {
+        "id": "kp-2",
+        "order": 2,
+        "title_zh": "远离赤道日照缩短、维生素 D 减少与补充",
+        "cue_zh": "解释高纬度地区冬季阳光减少导致维生素 D 不足，影响骨骼、牙齿与肌肉，不少人需服用片剂。",
+        "cue_en": "Less sunlight far from the equator lowers vitamin D, so many people take tablets.",
+        "keyword_groups": [
+          [
+            "sunlight",
+            "light",
+            "shorter days",
+            "equator",
+            "sun"
+          ],
+          [
+            "vitamin d",
+            "bones",
+            "teeth",
+            "muscles",
+            "tablets",
+            "supplements"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0030-6a8b9b",
+          "s-0031-05bc3b",
+          "s-0032-b3c5e3",
+          "s-0033-bad0f6",
+          "s-0034-5a3f76"
+        ],
+        "evidence_start": 98.21,
+        "evidence_end": 122.31
+      },
+      {
+        "id": "kp-3",
+        "order": 3,
+        "title_zh": "Kari Leibovitz 从讨厌冬天到转变心态",
+        "cue_zh": "介绍健康心理学家 Kari Leibovitz 曾成长于以夏天为中心的海滨小镇，过去觉得冬天压抑受限。",
+        "cue_en": "Psychologist Kari Leibovitz is a reformed winter hater from a summer-centric beach town.",
+        "keyword_groups": [
+          [
+            "kari",
+            "psychologist",
+            "author",
+            "how to winter"
+          ],
+          [
+            "reformed",
+            "used to hate",
+            "hated winter",
+            "beach town",
+            "summer-centric",
+            "limiting",
+            "summer"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0036-ea8204",
+          "s-0038-5cfafc",
+          "s-0039-e10d1b",
+          "s-0040-e7dae6"
+        ],
+        "evidence_start": 127.71,
+        "evidence_end": 156.93
+      },
+      {
+        "id": "kp-4",
+        "order": 4,
+        "title_zh": "挪威人积极拥抱冬季 vs 英国人未调整习惯",
+        "cue_zh": "对比挪威人既滑雪也享受烛光围炉，而英国人因不随季节改变生活习惯而更排斥冬天。",
+        "cue_en": "People in Norway embrace winter with seasonal activities, unlike many in the UK.",
+        "keyword_groups": [
+          [
+            "norway",
+            "norwegian",
+            "extreme winters",
+            "embrace",
+            "skiing",
+            "candlelight",
+            "cosy",
+            "fire"
+          ],
+          [
+            "uk",
+            "british",
+            "behaviour",
+            "behavior",
+            "change",
+            "season",
+            "adapt"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0053-abc378",
+          "s-0054-6ff6fb",
+          "s-0055-b85b68",
+          "s-0056-00947b"
+        ],
+        "evidence_start": 207.94,
+        "evidence_end": 240.12
+      },
+      {
+        "id": "kp-5",
+        "order": 5,
+        "title_zh": "全年高产是谬误，应效仿自然放慢节奏多休息",
+        "cue_zh": "说明硬扛并追求全年同等高产是谬误；动植物会放慢甚至冬眠，人类也应适度休息。",
+        "cue_en": "Expecting year-round productivity is a fallacy; we should slow down and rest like nature.",
+        "keyword_groups": [
+          [
+            "tough it out",
+            "productive",
+            "productivity",
+            "fallacy",
+            "myth",
+            "mistaken"
+          ],
+          [
+            "slow down",
+            "slowing down",
+            "rest",
+            "hibernate",
+            "animals",
+            "plants",
+            "trees",
+            "nature"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0058-05c2a2",
+          "s-0060-648d3e",
+          "s-0061-022def",
+          "s-0062-486b67",
+          "s-0068-6061ae",
+          "s-0073-c029e3"
+        ],
+        "evidence_start": 245.0,
+        "evidence_end": 318.0
+      }
+    ],
+    "target_vocab": [
+      {
+        "term": "reformed",
+        "meaning_zh": "改过自新的；态度转变的",
+        "variants": [
+          "reformed"
+        ]
+      },
+      {
+        "term": "summer-centric",
+        "meaning_zh": "以夏天为中心的",
+        "variants": [
+          "summer-centric",
+          "summer centric",
+          "centric"
+        ]
+      },
+      {
+        "term": "limiting",
+        "meaning_zh": "受限制的；阻碍发挥的",
+        "variants": [
+          "limiting",
+          "limit"
+        ]
+      },
+      {
+        "term": "tough it out",
+        "meaning_zh": "硬扛；独自挺过难关",
+        "variants": [
+          "tough it out"
+        ]
+      },
+      {
+        "term": "productive",
+        "meaning_zh": "高产的；富有成效的",
+        "variants": [
+          "productive",
+          "productivity"
+        ]
+      },
+      {
+        "term": "fallacy",
+        "meaning_zh": "谬误；普遍但错误的观念",
+        "variants": [
+          "fallacy",
+          "fallacies"
+        ]
+      }
+    ],
+    "model_summary_en": "This episode explores why many people feel tired or depressed during winter, with some experiencing seasonal affective disorder (SAD). One factor is reduced sunlight in countries far from the equator, which lowers vitamin D levels needed for healthy bones, teeth and muscles, leading many to take tablets. However, health psychologist Kari Leibovitz—a reformed winter hater who grew up in a summer-centric beach town where winter felt limiting—suggests mindset matters too. Drawing on Norway, she notes that people embrace extreme winters through skiing and cosy evenings by candlelight, whereas people in the UK often fail to adapt their behaviour. Finally, she argues that trying to tough it out and stay equally productive year-round is a fallacy; just as plants and animals slow down or hibernate, humans should rest and enjoy seasonal activities.",
+    "model_summary_zh": "本期节目探讨为何许多人在冬季情绪低落甚至患上季节性情感障碍（SAD）。一方面，远离赤道的国家日照缩短，导致维生素 D 摄入减少，不少人需要服片剂补充以保护骨骼、牙齿与肌肉。另一方面，健康心理学家 Kari Leibovitz（成长于以夏季为中心的海滨小镇、已转变心态的“前冬季厌恶者”）指出，心态与习惯同样关键：挪威人积极拥抱严冬，既滑雪也围炉烛光取暖；而英国人往往不随季节调整习惯。最后她强调，认为人类应硬扛寒冬、全年保持同等高产是一种谬误，应像自然界动植物一样放慢节奏、适度休息并享受冬季独有的乐趣。",
+    "created_at": "2026-12-30T07:50:00+00:00"
+  },
+  "last_result": null,
+  "history_count": 0
+}

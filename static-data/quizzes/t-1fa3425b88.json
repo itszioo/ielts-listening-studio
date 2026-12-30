@@ -1,0 +1,367 @@
+{
+  "paper": {
+    "id": "exam-gift05pro",
+    "track_id": "t-1fa3425b88",
+    "track_title": "What makes a good gift?",
+    "is_bbc_six_min": true,
+    "engine": "llm",
+    "model_used": "Antigravity Pro 精编真题",
+    "source_cefr": "B2",
+    "source_ielts_band": "6.0–6.5",
+    "difficulty_tier": "exam_hard",
+    "target_ielts_band": "7.0–7.5",
+    "prep_seconds": 30,
+    "recommended_speed": 1.0,
+    "total_questions": 10,
+    "created_at": "2026-12-30T03:00:00+00:00",
+    "sections": [
+      {
+        "id": "sec-completion",
+        "title": "Questions 1–4 · Note Completion",
+        "type": "completion",
+        "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-1",
+            "number": 1,
+            "type": "completion",
+            "prompt": "Although Phil wrote everything down on a list during childhood, he now strongly prefers receiving a ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "surprise"
+            ],
+            "evidence_sentence_ids": [
+              "s-0023-611422",
+              "s-0024-480f38"
+            ],
+            "evidence_start": 84.42,
+            "evidence_end": 92.06,
+            "synonym_map": [
+              "when I was a kid → during childhood",
+              "much rather have → strongly prefers receiving"
+            ],
+            "distractor_note": "典型时间转折干扰：童年时他偏爱 list，但 now 之后转向了 surprise。",
+            "explanation_zh": "Phil 说小时候会把想要的东西列在清单上，但现在更喜欢收到惊喜礼物（surprise）。"
+          },
+          {
+            "id": "q-2",
+            "number": 2,
+            "type": "completion",
+            "prompt": "Besides bringing joy to the other person, a second core objective of gift-giving is to reinforce our ________ with them.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "relationship"
+            ],
+            "evidence_sentence_ids": [
+              "s-0035-07669d",
+              "s-0036-070579"
+            ],
+            "evidence_start": 143.8,
+            "evidence_end": 153.04,
+            "synonym_map": [
+              "two main goals → core objective",
+              "will be happy → bringing joy",
+              "strengthen → reinforce"
+            ],
+            "distractor_note": "注意同义替换 strengthen → reinforce，空格填单数名词 relationship。",
+            "explanation_zh": "研究者发现送礼有两大目标：让对方开心，以及巩固彼此的关系（relationship）。"
+          },
+          {
+            "id": "q-3",
+            "number": 3,
+            "type": "completion",
+            "prompt": "Harvard Business School researcher Francesca Gino conducted an investigation focusing specifically on ________ presents.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "wedding"
+            ],
+            "evidence_sentence_ids": [
+              "s-0041-72690f"
+            ],
+            "evidence_start": 177.34,
+            "evidence_end": 184.6,
+            "synonym_map": [
+              "research into → investigation focusing specifically on",
+              "gifts → presents"
+            ],
+            "distractor_note": "开篇一直在聊 Christmas gifts，此处进入哈佛研究时场景切换为 wedding gifts，切勿惯性误填 Christmas。",
+            "explanation_zh": "哈佛商学院学者 Francesca Gino 在节目中分享的是她针对婚礼礼物（wedding gifts）开展的研究。"
+          },
+          {
+            "id": "q-4",
+            "number": 4,
+            "type": "completion",
+            "prompt": "In her survey, Gino compared the views of newlyweds with those of the wedding ________ who purchased the presents.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "guests"
+            ],
+            "evidence_sentence_ids": [
+              "s-0043-0e0227"
+            ],
+            "evidence_start": 191.58,
+            "evidence_end": 199.12,
+            "synonym_map": [
+              "married couples → newlyweds",
+              "bought the gifts → purchased the presents"
+            ],
+            "distractor_note": "注意复数 -s（guests）；后文同位语 givers 也可理解，但原句紧接 wedding 后的名词是 guests。",
+            "explanation_zh": "研究同时调查了收礼的新婚夫妇与买礼物的婚礼宾客（wedding guests），以对比双方心理预期。"
+          }
+        ]
+      },
+      {
+        "id": "sec-mcq",
+        "title": "Questions 5–7 · Multiple Choice",
+        "type": "mcq_single",
+        "instruction": "Choose the correct letter, A, B, C or D. For Question 7, choose TWO letters, A–E.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-5",
+            "number": 5,
+            "type": "mcq_single",
+            "prompt": "What mismatch did Francesca Gino uncover between gift givers and gift recipients?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Recipients felt embarrassed when guests bought items directly from their wedding registry."
+              },
+              {
+                "label": "B",
+                "text": "Givers mistakenly thought off-list surprises would seem more caring, whereas recipients clearly favoured requested items."
+              },
+              {
+                "label": "C",
+                "text": "Both givers and recipients agreed that unsolicited presents were much more appreciated."
+              },
+              {
+                "label": "D",
+                "text": "Wedding guests refused to use wish lists because the items requested were usually unavailable."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0044-2d806c",
+              "s-0045-b26895",
+              "s-0049-c2f5e9"
+            ],
+            "evidence_start": 199.62,
+            "evidence_end": 247.94,
+            "synonym_map": [
+              "wrongly assume → mistakenly thought",
+              "unsolicited gifts ... not part of the registry → off-list surprises",
+              "thoughtful and considerate → caring",
+              "preferred gifts on their list quite strongly → clearly favoured requested items"
+            ],
+            "distractor_note": "C 项把送礼者的误判（believed）说成了双方共识；D 项曲解了后一句对 wish list 的补充说明。",
+            "explanation_zh": "研究发现送礼者误以为清单外的惊喜礼物更体贴周到，但收礼者实际上更偏爱自己清单上请求过的礼物，故选 B。"
+          },
+          {
+            "id": "q-6",
+            "number": 6,
+            "type": "mcq_single",
+            "prompt": "According to host Tim Harford, why do people often end up buying unwanted physical objects instead of experiences?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Material gifts build deeper long-term emotional bonds than shared experiences."
+              },
+              {
+                "label": "B",
+                "text": "Concert and museum tickets are significantly more expensive than everyday items."
+              },
+              {
+                "label": "C",
+                "text": "Experiences are awkward to package up as a physical present to unwrap."
+              },
+              {
+                "label": "D",
+                "text": "Recipients generally distrust vouchers because they cannot confirm the price."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0053-df7dfd",
+              "s-0055-5e3103",
+              "s-0059-a7eef5",
+              "s-0060-92c419"
+            ],
+            "evidence_start": 262.58,
+            "evidence_end": 345.45,
+            "synonym_map": [
+              "difficult to wrap an experience → awkward to package up as a physical present to unwrap",
+              "unwanted stuff → unwanted physical objects"
+            ],
+            "distractor_note": "A 项与 Francesca 的结论完全相反（体验比实物更能增进感情）；B 和 D 项原文未提及。",
+            "explanation_zh": "Tim Harford 指出尽管人们更喜欢体验，但因为体验很难像实物那样用包装纸包起来拆开，人们往往还是买了不需要的实物，故选 C。"
+          },
+          {
+            "id": "q-7",
+            "number": 7,
+            "type": "mcq_multi",
+            "prompt": "Which TWO points are confirmed towards the end of the conversation?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Phil feels worried that his Christmas gifts this year will disappoint his family."
+              },
+              {
+                "label": "B",
+                "text": "Phil remains confident that the Christmas presents he has already bought will go down well."
+              },
+              {
+                "label": "C",
+                "text": "The quiz statement claiming people prefer objects over experiences turns out to be true."
+              },
+              {
+                "label": "D",
+                "text": "Phil correctly answers the episode's quiz question by selecting 'false'."
+              },
+              {
+                "label": "E",
+                "text": "Becca admits that she personally dislikes receiving experiential gifts such as concert tickets."
+              }
+            ],
+            "select_count": 2,
+            "correct_answers": [
+              "B",
+              "D"
+            ],
+            "evidence_sentence_ids": [
+              "s-0062-b69596",
+              "s-0063-75e27c",
+              "s-0064-82dbd8",
+              "s-0067-78e52d",
+              "s-0069-734a04",
+              "s-0070-ad7bb1"
+            ],
+            "evidence_start": 348.73,
+            "evidence_end": 385.25,
+            "synonym_map": [
+              "I've got it covered / they'll be good → remains confident ... will go down well",
+              "you are correct, it is false → correctly answers ... by selecting 'false'"
+            ],
+            "distractor_note": "注意习语 I've got it covered 表示胸有成竹（排除 A）；C 项与最终公布的答案 false 相反。",
+            "explanation_zh": "Phil 对今年准备的圣诞礼物很有信心（B），并且准确听出节目内容答对了开头判断题（选 false，D）。"
+          }
+        ]
+      },
+      {
+        "id": "sec-matching",
+        "title": "Questions 8–10 · Matching",
+        "type": "matching",
+        "instruction": "Which description (A–E) best matches each expression below? Write the correct letter, A–E.",
+        "shared_options": [
+          {
+            "label": "A",
+            "text": "Given or offered without having been requested beforehand"
+          },
+          {
+            "label": "B",
+            "text": "A close, enduring emotional tie between two people"
+          },
+          {
+            "label": "C",
+            "text": "Something tangible and physical that can be touched or held"
+          },
+          {
+            "label": "D",
+            "text": "To enclose an item in decorative paper before handing it over"
+          },
+          {
+            "label": "E",
+            "text": "A written collection of items a person hopes others will buy for them"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q-8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "Unsolicited",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "A"
+            ],
+            "evidence_sentence_ids": [
+              "s-0073-223d5d"
+            ],
+            "evidence_start": 393.45,
+            "evidence_end": 395.81,
+            "synonym_map": [
+              "not asked for → without having been requested beforehand"
+            ],
+            "distractor_note": "注意五个选项都对应本集真实词汇，不要把 unsolicited 和 wish list（E）混淆。",
+            "explanation_zh": "原声总结 unsolicited 意为未经请求的、未主动索要的，对应 A。"
+          },
+          {
+            "id": "q-9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "A bond",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0075-dc36f4"
+            ],
+            "evidence_start": 400.41,
+            "evidence_end": 403.37,
+            "synonym_map": [
+              "a close relationship with someone → a close, enduring emotional tie between two people"
+            ],
+            "distractor_note": "紧接在 wish list 之后，注意区分 bond（B）与 material（C）。",
+            "explanation_zh": "原声总结 a bond 指人与人之间紧密的感情纽带或亲密关系，对应 B。"
+          },
+          {
+            "id": "q-10",
+            "number": 10,
+            "type": "matching",
+            "prompt": "Material gifts",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0076-e9c823"
+            ],
+            "evidence_start": 404.11,
+            "evidence_end": 407.57,
+            "synonym_map": [
+              "physical gifts that you can touch or hold → tangible and physical that can be touched or held"
+            ],
+            "distractor_note": "D 项对应紧随其后的 wrap，注意听清最后一个词汇解释。",
+            "explanation_zh": "原声总结 material gifts 指看得见摸得着的实物礼物，对应 C。"
+          }
+        ]
+      }
+    ]
+  },
+  "last_submission": null
+}

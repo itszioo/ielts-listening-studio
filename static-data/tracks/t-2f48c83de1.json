@@ -1,0 +1,1717 @@
+{
+  "id": "t-2f48c83de1",
+  "title": "Is ignoring someone ever OK?",
+  "collection": "BBC 6 Minute English",
+  "accent": "",
+  "filename": "t-2f48c83de1.mp3",
+  "original_filename": "Is ignoring someone ever OK?.mp3",
+  "source_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr6j7k.mp3",
+  "duration": 373.42,
+  "model": "large-v3-turbo",
+  "device_used": "cuda (float16)",
+  "difficulty": {
+    "version": 2,
+    "cefr": "B2",
+    "score": 45.1,
+    "ielts_band": "6.0–6.5",
+    "wpm": 157.6,
+    "avg_sentence_words": 12.8,
+    "advanced_vocab_ratio": 7.5,
+    "lexical_diversity": 0.843,
+    "sentence_distribution": {
+      "A2": 22,
+      "B1": 32,
+      "B2": 16,
+      "C1": 0,
+      "C2": 0
+    },
+    "summary": "语速适中偏快（158 词/分），以日常高频词为主，整体约 B2（参考雅思 6.0–6.5）。"
+  },
+  "ads_analyzed": true,
+  "completed": false,
+  "completed_at": null,
+  "created_at": "2026-12-29T11:17:59.288026+00:00",
+  "updated_at": "2026-12-30T03:13:20.898983+00:00",
+  "sentences": [
+    {
+      "id": "s-0001-b58d20",
+      "start": 0.0,
+      "end": 0.52,
+      "text": "Hi Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0002-ba07e2",
+      "start": 0.72,
+      "end": 1.28,
+      "text": "Hi Becca.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0003-6c58f0",
+      "start": 1.6,
+      "end": 3.48,
+      "text": "Phil, I have a question for you.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0004-8ade39",
+      "start": 3.94,
+      "end": 7.18,
+      "text": "Have you ever ignored someone's message?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0005-57a1ac",
+      "start": 7.4,
+      "end": 12.16,
+      "text": "Okay, accidentally, probably loads of times, but deliberately?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0006-55d951",
+      "start": 12.36,
+      "end": 15.32,
+      "text": "I don't think so, I can't remember.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0007-2275ff",
+      "start": 15.58,
+      "end": 16.58,
+      "text": "What about you?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0008-76217c",
+      "start": 16.86,
+      "end": 20.38,
+      "text": "I might have ignored someone's message before.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0009-36cc1b",
+      "start": 20.86,
+      "end": 28.18,
+      "text": "Well, ignoring someone and stopping communication without telling them or explaining why is called ghosting.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0010-408381",
+      "start": 28.32,
+      "end": 32.44,
+      "text": "In the modern world, it feels like ghosting is happening more often.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0011-4e1f2c",
+      "start": 32.68,
+      "end": 40.28,
+      "text": "It's particularly common on dating apps and in relationships, but you can be ghosted by your friends too, and it hurts.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0012-5573be",
+      "start": 40.6,
+      "end": 50.0,
+      "text": "Today on 6 Minute English, we're talking about why someone might ghost you and asking the question, is ignoring someone ever okay?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0013-e2b9c6",
+      "start": 52.69,
+      "end": 55.31,
+      "text": "Right, as always, we'll start with a quiz question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0014-8a0148",
+      "start": 56.13,
+      "end": 67.81,
+      "text": "According to a survey of 1,000 people by the Thriving Centre of Psychology, when is the most common time to be ghosted when you're dating someone or want to date someone?",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0015-70483c",
+      "start": 68.19,
+      "end": 77.73,
+      "text": "Is it A, before the first date, B, after the first one or two dates, or C, after dating for a couple of months?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0016-74c9b6",
+      "start": 77.87,
+      "end": 80.49,
+      "text": "I'm going to say it's B, after one or two dates.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0017-6215d6",
+      "start": 80.77,
+      "end": 83.29,
+      "text": "All right, Phil, we'll find out the answer later in the programme.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0018-596b46",
+      "start": 83.29,
+      "end": 92.01,
+      "text": "Now, anyone who's been ghosted before will know what it feels like, but why does it hurt so much?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0019-2e9191",
+      "start": 92.31,
+      "end": 97.09,
+      "text": "Well, when someone ghosts you, it can feel confusing and uncertain.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0020-6e909f",
+      "start": 97.63,
+      "end": 109.41,
+      "text": "Researchers believe that because in this situation there's no big argument or disagreement, the person just stops replying, and people often aren't sure whether they'll ever get a response.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0021-6f799e",
+      "start": 109.85,
+      "end": 115.63,
+      "text": "BBC Radio 4 programme All In The Mind has been investigating the psychology of ghosting.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0022-28104c",
+      "start": 116.37,
+      "end": 119.61,
+      "text": "Listener Steph shared her experience of being ghosted.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0023-05a861",
+      "start": 120.65,
+      "end": 124.97,
+      "text": "A couple I knew well and helped me settle into a new country suddenly stopped talking to me.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0024-494cb6",
+      "start": 125.15,
+      "end": 129.21,
+      "text": "I thought I was in a safe space, so the sudden ghosting for me was horrendous.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0025-01f507",
+      "start": 129.41,
+      "end": 132.55,
+      "text": "I felt shame, exposed, and generally a bit rubbish.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0026-fa1d23",
+      "start": 133.03,
+      "end": 139.99,
+      "text": "I've put it down to life happening that way sometimes, but it's very strange that after all that time, this particular situation sticks with me.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0027-810d17",
+      "start": 139.99,
+      "end": 147.57,
+      "text": "Steph says that when she was ghosted, she felt exposed, meaning she felt unprotected or vulnerable.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0028-4bae45",
+      "start": 147.95,
+      "end": 151.49,
+      "text": "Steph never got any answers about the couple's behaviour.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0029-6f2b49",
+      "start": 151.81,
+      "end": 154.45,
+      "text": "She's put it down to life happening that way.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0030-ad0b81",
+      "start": 155.13,
+      "end": 162.11,
+      "text": "Putting something down to is an expression that means to think something is caused or explained by a particular thing.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0031-ba3b0a",
+      "start": 162.37,
+      "end": 174.55,
+      "text": "Even though Steph is describing something that happened a long time ago, she says the situation still sticks with her, meaning she remembers it well and it still upsets her.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0032-3e4630",
+      "start": 174.87,
+      "end": 183.39,
+      "text": "So, Becca, if we all agree that being ghosted feels pretty rubbish, why do people still do it?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0033-08b1a1",
+      "start": 183.55,
+      "end": 187.15,
+      "text": "Well, there are a few reasons that researchers have discovered.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0034-cb4134",
+      "start": 187.75,
+      "end": 191.79,
+      "text": "Sometimes ghosting is seen as acceptable or normal behaviour.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0035-93af90",
+      "start": 192.15,
+      "end": 198.15,
+      "text": "For example, on dating apps, people might feel that ghosting someone is common or usual.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0036-ff3ef4",
+      "start": 198.67,
+      "end": 206.81,
+      "text": "Another reason is that people often don't know what to say, and so sometimes saying nothing at all is an easier option.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0037-48f2f7",
+      "start": 207.49,
+      "end": 211.55,
+      "text": "And ghosting is also a way to avoid argument or conflict.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0038-0bd3bf",
+      "start": 211.93,
+      "end": 217.33,
+      "text": "Researcher Jilly Friedman explained more to BBC Radio 4 programme, all in the mind.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0039-65ed83",
+      "start": 218.25,
+      "end": 222.43,
+      "text": "We've done some work looking at this idea that ghosting is safer.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0040-7ed931",
+      "start": 222.57,
+      "end": 229.51,
+      "text": "So, if you're concerned about a conflict with someone, you're concerned they're going to lash out at you emotionally or physically,",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0041-753af9",
+      "start": 229.95,
+      "end": 237.15,
+      "text": "then keeping that distance and ghosting them can feel like the safer option because you're not putting yourself directly in their path.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0042-05c8e9",
+      "start": 237.49,
+      "end": 244.55,
+      "text": "Jilly says people might decide to ghost someone if they're afraid that person might lash out.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0043-e9d827",
+      "start": 244.75,
+      "end": 251.79,
+      "text": "And if someone lashes out, they react violently, either physically or by saying nasty things.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0044-5f4318",
+      "start": 252.13,
+      "end": 252.57,
+      "text": "Right.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0045-79b437",
+      "start": 252.59,
+      "end": 261.47,
+      "text": "If someone is likely to lash out, then ghosting might feel safer than telling them you don't want to speak anymore and putting yourself in their path.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0046-ab1411",
+      "start": 261.99,
+      "end": 265.19,
+      "text": "Putting yourself in someone's path means confronting them.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0047-db26d0",
+      "start": 265.65,
+      "end": 270.05,
+      "text": "So, Becca, I can see why people might choose to ghost someone.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0048-a17701",
+      "start": 270.73,
+      "end": 273.19,
+      "text": "Does this mean that ghosting is okay?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0049-b69659",
+      "start": 273.77,
+      "end": 275.93,
+      "text": "No, that's not what it means, Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0050-fe1586",
+      "start": 276.61,
+      "end": 282.01,
+      "text": "Jilly explains that the uncertainty of ghosting is actually more upsetting than rejection.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0051-377b64",
+      "start": 282.71,
+      "end": 287.25,
+      "text": "Rejection does feel bad, but it might be better in the long term.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0052-98bf05",
+      "start": 287.75,
+      "end": 289.51,
+      "text": "Let's hear again from Jilly.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0053-fd7d25",
+      "start": 289.51,
+      "end": 295.97,
+      "text": "It seems like people recover more quickly from being directly rejected than from being ghosted.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0054-dd32c6",
+      "start": 296.03,
+      "end": 298.51,
+      "text": "So, like, the effects of ghosting seem to linger.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0055-72a505",
+      "start": 298.87,
+      "end": 301.83,
+      "text": "Right, Phil, I think it's time we answer this week's question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0056-03b6c1",
+      "start": 302.11,
+      "end": 310.95,
+      "text": "And I asked you, according to a survey by the Thriving Centre of Psychology, when are people most likely to experience ghosting?",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0057-dc3c18",
+      "start": 311.21,
+      "end": 315.99,
+      "text": "Yeah, and I said this is definitely something that happens after the first one or two dates, right?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0058-610d1f",
+      "start": 315.99,
+      "end": 316.87,
+      "text": "Wrong!",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0059-379f25",
+      "start": 317.25,
+      "end": 323.33,
+      "text": "Actually, 25% of people have experienced ghosting before the first date has even begun.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0060-df789c",
+      "start": 323.63,
+      "end": 332.83,
+      "text": "OK, let's recap the vocabulary we learnt in this programme, starting with ghosting, which means ignoring someone without explaining why.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0061-d032a8",
+      "start": 333.07,
+      "end": 337.63,
+      "text": "If someone feels exposed, they feel unprotected and vulnerable.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0062-52eeef",
+      "start": 338.21,
+      "end": 345.39,
+      "text": "The expression put something down to means to think something is caused or explained by a particular thing.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0063-cf0718",
+      "start": 345.39,
+      "end": 350.91,
+      "text": "If something sticks with you, you remember it and still have emotions about it.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0064-2ad0fc",
+      "start": 351.25,
+      "end": 353.85,
+      "text": "To lash out is to react with anger.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0065-4df47a",
+      "start": 354.51,
+      "end": 358.87,
+      "text": "And in someone's path means confront them.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0066-b1cd5d",
+      "start": 359.11,
+      "end": 361.31,
+      "text": "Once again, our six minutes are up.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0067-a27ac2",
+      "start": 361.63,
+      "end": 364.11,
+      "text": "Test what you've learnt with the worksheet on our website,",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0068-0010fd",
+      "start": 365.39,
+      "end": 366.67,
+      "text": "bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0069-4d5a0f",
+      "start": 366.73,
+      "end": 368.67,
+      "text": "Thanks for joining us and goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0070-e013ab",
+      "start": 369.11,
+      "end": 369.43,
+      "text": "Bye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    }
+  ]
+}

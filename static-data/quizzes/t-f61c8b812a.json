@@ -1,0 +1,361 @@
+{
+  "paper": {
+    "id": "exam-coffee3pro",
+    "track_id": "t-f61c8b812a",
+    "track_title": "The future of Vietnam’s coffee",
+    "is_bbc_six_min": true,
+    "engine": "llm",
+    "model_used": "Antigravity Pro 每日自动出题",
+    "source_cefr": "B2",
+    "source_ielts_band": "6.0–6.5",
+    "difficulty_tier": "exam_hard",
+    "target_ielts_band": "7.0–7.5",
+    "prep_seconds": 30,
+    "recommended_speed": 1.0,
+    "total_questions": 10,
+    "created_at": "2026-12-29T11:50:00+00:00",
+    "sections": [
+      {
+        "id": "sec-completion",
+        "title": "Questions 1–4 · Note Completion",
+        "type": "completion",
+        "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-1",
+            "number": 1,
+            "type": "completion",
+            "prompt": "Vietnamese journalist Sen Nguyen admits she has already consumed ________ cups of coffee earlier that day.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "three",
+              "3"
+            ],
+            "evidence_sentence_ids": [
+              "s-0041-3a5267"
+            ],
+            "evidence_start": 160.74,
+            "evidence_end": 163.58,
+            "synonym_map": [
+              "had → consumed"
+            ],
+            "distractor_note": "开头 Neil 提到自己每天喝 two cups，属于前置数字干扰，Sen 当天已喝了 third / three cups。",
+            "explanation_zh": "原声确认越南记者 Sen 当天已经喝了三杯（three）咖啡。"
+          },
+          {
+            "id": "q-2",
+            "number": 2,
+            "type": "completion",
+            "prompt": "Ranking behind only ________ in global coffee exports, Vietnam is best known for growing Robusta beans.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "Brazil"
+            ],
+            "evidence_sentence_ids": [
+              "s-0045-ffd71f",
+              "s-0047-5e0aa0"
+            ],
+            "evidence_start": 171.81,
+            "evidence_end": 188.03,
+            "synonym_map": [
+              "second biggest exporter ... after → ranking behind only",
+              "famous for → best known for"
+            ],
+            "distractor_note": "注意专有名词拼写 Brazil，不要误填豆种名称 Arabica。",
+            "explanation_zh": "越南是全球第二大咖啡出口国，仅次于巴西（Brazil）。"
+          },
+          {
+            "id": "q-3",
+            "number": 3,
+            "type": "completion",
+            "prompt": "Consumers in markets such as the UK tend to favour Arabica because its taste is sweeter and less ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "bitter"
+            ],
+            "evidence_sentence_ids": [
+              "s-0048-093503"
+            ],
+            "evidence_start": 188.37,
+            "evidence_end": 194.67,
+            "synonym_map": [
+              "often preferred → tend to favour",
+              "places like the UK → markets such as the UK"
+            ],
+            "distractor_note": "题干已保留 sweeter，需紧跟捕获并列形容词 bitter。",
+            "explanation_zh": "英国等地消费者偏爱阿拉比卡豆，因为它比罗布斯塔更甜、苦味更低（less bitter）。"
+          },
+          {
+            "id": "q-4",
+            "number": 4,
+            "type": "completion",
+            "prompt": "Unlike Robusta, Arabica crops thrive best in cooler regions situated at higher ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "altitudes"
+            ],
+            "evidence_sentence_ids": [
+              "s-0053-bf1f96"
+            ],
+            "evidence_start": 209.47,
+            "evidence_end": 213.05,
+            "synonym_map": [
+              "plants → crops",
+              "prefer to be in → thrive best in",
+              "climates → regions"
+            ],
+            "distractor_note": "注意复数 -s（altitudes），这是雅思 Part 4 经典单复数考点。",
+            "explanation_zh": "原声说明阿拉比卡咖啡树偏好高海拔（higher altitudes）的凉爽气候。"
+          }
+        ]
+      },
+      {
+        "id": "sec-mcq",
+        "title": "Questions 5–7 · Multiple Choice",
+        "type": "mcq_single",
+        "instruction": "Choose the correct letter, A, B, C or D. For Question 7, choose TWO letters, A–E.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-5",
+            "number": 5,
+            "type": "mcq_single",
+            "prompt": "How might rising global temperatures alter international coffee consumption in the future?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Arabica will become cheaper to cultivate across tropical lowlands."
+              },
+              {
+                "label": "B",
+                "text": "Robusta and Arabica–Robusta blends could gain popularity as Arabica grows costlier."
+              },
+              {
+                "label": "C",
+                "text": "UK consumers are expected to stop drinking coffee completely."
+              },
+              {
+                "label": "D",
+                "text": "Vietnam plans to replace all its Robusta farms with Arabica plantations."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0054-5ae56f",
+              "s-0057-d6f82a",
+              "s-0058-d8c50c"
+            ],
+            "evidence_start": 213.05,
+            "evidence_end": 234.81,
+            "synonym_map": [
+              "more expensive → costlier",
+              "another option, or blends → blends could gain popularity"
+            ],
+            "distractor_note": "A 项把 harder / more expensive 反说成了 cheaper。",
+            "explanation_zh": "随着全球变暖导致阿拉比卡种植更难、价格更贵，罗布斯塔及其拼配豆可能更受欢迎，故选 B。"
+          },
+          {
+            "id": "q-6",
+            "number": 6,
+            "type": "mcq_single",
+            "prompt": "What observation does Sen Nguyen make about coffee farmers in southern Vietnam?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "They deny that rainfall and heat have changed over recent years."
+              },
+              {
+                "label": "B",
+                "text": "They regularly attend international conferences on global temperature rises."
+              },
+              {
+                "label": "C",
+                "text": "They experience severe weather firsthand rather than framing it as 'climate change'."
+              },
+              {
+                "label": "D",
+                "text": "They have been completely unaffected by extreme weather compared to Arabica growers."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0061-46c031",
+              "s-0062-b4b924",
+              "s-0064-2c02f7",
+              "s-0070-2db79c"
+            ],
+            "evidence_start": 245.49,
+            "evidence_end": 308.65,
+            "synonym_map": [
+              "don't use the word climate change / frame of mind → rather than framing it as 'climate change'",
+              "see it from their working experience → experience severe weather firsthand"
+            ],
+            "distractor_note": "高阶理解陷阱：原声说农民不用 climate change 这个词，容易被误听为 A（否认天气变化）或 D（未受影响）。",
+            "explanation_zh": "Sen 强调越南南部咖农很少用“气候变化”这个术语，而是从自身劳作体验出发感受极端高温与反常降雨，故选 C。"
+          },
+          {
+            "id": "q-7",
+            "number": 7,
+            "type": "mcq_multi",
+            "prompt": "Which TWO facts are confirmed before the vocabulary recap?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Approximately 1 million workers are employed in Vietnam's coffee sector."
+              },
+              {
+                "label": "B",
+                "text": "About 2.5 million people work in Vietnam's coffee industry."
+              },
+              {
+                "label": "C",
+                "text": "Robusta growers in Vietnam are also feeling the effects of climate change."
+              },
+              {
+                "label": "D",
+                "text": "Only Arabica farmers face any risk from shifting weather patterns."
+              },
+              {
+                "label": "E",
+                "text": "Half a million people in Vietnam drink three cups of coffee daily."
+              }
+            ],
+            "select_count": 2,
+            "correct_answers": [
+              "B",
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0071-bacb7b",
+              "s-0073-5b64c2",
+              "s-0074-4f579a",
+              "s-0077-7cc943"
+            ],
+            "evidence_start": 309.05,
+            "evidence_end": 336.54,
+            "synonym_map": [
+              "impacting farmers growing Robusta → feeling the effects of climate change"
+            ],
+            "distractor_note": "A 项 1 million 是 Neil 猜错的答案；E 项把 500,000 选项和 three cups 拼凑成了假命题。",
+            "explanation_zh": "原声说明尽管阿拉比卡受冲击更大，越南罗布斯塔咖农同样受到影响（C）；且越南咖啡行业从业者约 250 万人（B）。"
+          }
+        ]
+      },
+      {
+        "id": "sec-matching",
+        "title": "Questions 8–10 · Matching",
+        "type": "matching",
+        "instruction": "Which description (A–E) best matches each expression below? Write the correct letter, A–E.",
+        "shared_options": [
+          {
+            "label": "A",
+            "text": "Caught in the act of doing something secret or frowned upon"
+          },
+          {
+            "label": "B",
+            "text": "Unpredictable and shifting frequently without a steady pattern"
+          },
+          {
+            "label": "C",
+            "text": "So harsh or intense that it is extremely hard to endure"
+          },
+          {
+            "label": "D",
+            "text": "To confess or admit something informally when pressed"
+          },
+          {
+            "label": "E",
+            "text": "A particular mental outlook, attitude, or way of interpreting events"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q-8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "Busted",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "A"
+            ],
+            "evidence_sentence_ids": [
+              "s-0081-17b115"
+            ],
+            "evidence_start": 351.16,
+            "evidence_end": 355.72,
+            "synonym_map": [
+              "discovered doing something you shouldn't be or that you were hiding → caught in the act of doing something secret or frowned upon"
+            ],
+            "distractor_note": "D 项对应前一句的 fess up，是同场出现的高频干扰项。",
+            "explanation_zh": "原声解释 busted 指偷做某事被抓现行，对应 A。"
+          },
+          {
+            "id": "q-9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "Erratic",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0082-69bd40"
+            ],
+            "evidence_start": 356.3,
+            "evidence_end": 359.46,
+            "synonym_map": [
+              "unpredictable and changing often → unpredictable and shifting frequently"
+            ],
+            "distractor_note": "C 项对应紧邻的 unbearable，注意听清词义区分。",
+            "explanation_zh": "原声解释 erratic 指反常多变、难以预测，对应 B。"
+          },
+          {
+            "id": "q-10",
+            "number": 10,
+            "type": "matching",
+            "prompt": "A frame of mind",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "E"
+            ],
+            "evidence_sentence_ids": [
+              "s-0084-9c85fe"
+            ],
+            "evidence_start": 364.22,
+            "evidence_end": 368.16,
+            "synonym_map": [
+              "way of thinking, perspective or mood → mental outlook, attitude, or way of interpreting events"
+            ],
+            "distractor_note": "五个选项均出自本集真实词汇，必须精准配对。",
+            "explanation_zh": "原声解释 a frame of mind 指思维方式、视角或心态，对应 E。"
+          }
+        ]
+      }
+    ]
+  },
+  "last_submission": null
+}

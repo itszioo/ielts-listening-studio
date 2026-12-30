@@ -1,0 +1,212 @@
+{
+  "rubric": {
+    "track_id": "t-f61c8b812a",
+    "track_title": "The future of Vietnam’s coffee",
+    "engine": "pro",
+    "topic_zh": "越南作为全球第二大咖啡出口国的罗布斯塔豆地位、气候变暖对阿拉比卡豆的冲击与市场替代趋势，以及越南咖农对极端天气的切身体会",
+    "recommended_words_min": 70,
+    "recommended_words_max": 160,
+    "key_points": [
+      {
+        "id": "kp-1",
+        "order": 1,
+        "title_zh": "越南全球第二大咖啡出口国地位与豆种对比",
+        "cue_zh": "说明越南是仅次于巴西的全球第二大咖啡出口国，主打罗布斯塔豆，英国等地因更甜少苦偏好阿拉比卡。",
+        "cue_en": "Vietnam is the second-largest exporter after Brazil, known for Robusta rather than sweeter Arabica.",
+        "keyword_groups": [
+          [
+            "vietnam",
+            "second",
+            "brazil",
+            "exporter"
+          ],
+          [
+            "robusta",
+            "arabica",
+            "sweeter",
+            "bitter",
+            "uk"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0045-ffd71f",
+          "s-0047-5e0aa0",
+          "s-0048-093503"
+        ],
+        "evidence_start": 171.81,
+        "evidence_end": 194.67
+      },
+      {
+        "id": "kp-2",
+        "order": 2,
+        "title_zh": "气候变暖冲击高海拔凉爽产区的阿拉比卡豆",
+        "cue_zh": "解释阿拉比卡偏好高海拔凉爽气候，气温上升使其更难种植且价格可能上涨。",
+        "cue_en": "Arabica prefers cooler higher altitudes, so rising temperatures make it harder and costlier to grow.",
+        "keyword_groups": [
+          [
+            "cooler",
+            "altitudes",
+            "higher",
+            "temperatures",
+            "climate change",
+            "warming"
+          ],
+          [
+            "harder",
+            "difficult",
+            "expensive",
+            "arabica"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0053-bf1f96",
+          "s-0054-5ae56f",
+          "s-0057-d6f82a"
+        ],
+        "evidence_start": 209.47,
+        "evidence_end": 230.11
+      },
+      {
+        "id": "kp-3",
+        "order": 3,
+        "title_zh": "未来消费或转向更多罗布斯塔及拼配豆",
+        "cue_zh": "指出随着阿拉比卡变贵，罗布斯塔咖啡或两种豆子的拼配可能成为更多消费者的选择。",
+        "cue_en": "Consumers may shift towards Robusta or Arabica-Robusta blends in the future.",
+        "keyword_groups": [
+          [
+            "robusta",
+            "vietnamese"
+          ],
+          [
+            "blends",
+            "option",
+            "future",
+            "drink more",
+            "popular"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0055-66eb23",
+          "s-0058-d8c50c"
+        ],
+        "evidence_start": 218.63,
+        "evidence_end": 234.81
+      },
+      {
+        "id": "kp-4",
+        "order": 4,
+        "title_zh": "越南南部咖农很少谈「气候变化」而关注体感天气",
+        "cue_zh": "提及记者 Sen Nguyen 观察到当地农民不用“气候变化”这个概念，而是形容天气反常多变、酷热难耐。",
+        "cue_en": "Farmers in southern Vietnam rarely use 'climate change', describing erratic rain and unbearable heat instead.",
+        "keyword_groups": [
+          [
+            "farmers",
+            "sen",
+            "southern vietnam",
+            "working experience"
+          ],
+          [
+            "erratic",
+            "unbearable",
+            "heat",
+            "rain",
+            "frame of mind",
+            "don't use"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0061-46c031",
+          "s-0063-fd2b6d",
+          "s-0064-2c02f7",
+          "s-0070-2db79c"
+        ],
+        "evidence_start": 245.49,
+        "evidence_end": 308.65
+      },
+      {
+        "id": "kp-5",
+        "order": 5,
+        "title_zh": "罗布斯塔咖农亦受波及，约 250 万人从事咖啡业",
+        "cue_zh": "说明极端天气同样影响着越南罗布斯塔咖农，且结尾揭晓越南有约 250 万人依赖咖啡产业。",
+        "cue_en": "Robusta growers are affected too, and 2.5 million people work in Vietnam's coffee industry.",
+        "keyword_groups": [
+          [
+            "robusta",
+            "impacting",
+            "affecting",
+            "growers"
+          ],
+          [
+            "2.5 million",
+            "two and a half million",
+            "work",
+            "industry",
+            "employed"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0071-bacb7b",
+          "s-0077-7cc943"
+        ],
+        "evidence_start": 309.05,
+        "evidence_end": 336.54
+      }
+    ],
+    "target_vocab": [
+      {
+        "term": "function",
+        "meaning_zh": "正常运作；有效工作",
+        "variants": [
+          "function",
+          "functioning",
+          "functions"
+        ]
+      },
+      {
+        "term": "fess up",
+        "meaning_zh": "坦白；老实承认",
+        "variants": [
+          "fess up"
+        ]
+      },
+      {
+        "term": "busted",
+        "meaning_zh": "偷做某事被抓现行",
+        "variants": [
+          "busted"
+        ]
+      },
+      {
+        "term": "erratic",
+        "meaning_zh": "反常多变的；难以预测的",
+        "variants": [
+          "erratic"
+        ]
+      },
+      {
+        "term": "unbearable",
+        "meaning_zh": "难以忍受的",
+        "variants": [
+          "unbearable"
+        ]
+      },
+      {
+        "term": "frame of mind",
+        "meaning_zh": "心态；思维视角",
+        "variants": [
+          "frame of mind"
+        ]
+      }
+    ],
+    "model_summary_en": "This episode looks at how climate change could reshape the global coffee market and Vietnam's coffee industry. Vietnam is the world's second-largest coffee exporter after Brazil, famous for Robusta beans, whereas consumers in places like the UK often prefer Arabica because it is sweeter and less bitter. However, Arabica thrives in cooler climates at higher altitudes, so rising global temperatures are making it harder and more expensive to grow. As a result, Vietnamese Robusta and Arabica–Robusta blends may become more popular options in the future. Meanwhile, journalist Sen Nguyen notes that farmers in southern Vietnam rarely use the term 'climate change' or view difficulties through that frame of mind; instead, they describe erratic weather and unbearable heat based on their daily work. Crucially, climate impacts are affecting Robusta growers too, in an industry that employs around 2.5 million people in Vietnam.",
+    "model_summary_zh": "本期节目聚焦气候变化对全球咖啡格局与越南咖啡产业的影响。越南是仅次于巴西的世界第二大咖啡出口国，盛产罗布斯塔豆，而英国等地消费者因口感更甜、苦味更低更偏爱阿拉比卡豆。由于阿拉比卡依赖高海拔凉爽气候，全球变暖正使其种植更难、成本更高，因此未来人们可能转向越南罗布斯塔豆或拼配豆。同时，记者 Sen Nguyen 指出，越南南部咖农很少用“气候变化”这一术语看待问题，而是从劳作体验出发感受反常多变的降雨与难以忍受的酷热。最终节目强调，罗布斯塔种植者同样受到冲击，而整个越南咖啡行业养活了约 250 万从业者。",
+    "created_at": "2026-12-30T07:50:00+00:00"
+  },
+  "last_result": null,
+  "history_count": 0
+}

@@ -1,0 +1,368 @@
+{
+  "paper": {
+    "id": "exam-genz001pro",
+    "track_id": "t-1c79c0ca08",
+    "track_title": "Is Gen Z getting less intelligent?",
+    "is_bbc_six_min": true,
+    "engine": "llm",
+    "model_used": "Antigravity Pro 每日自动出题",
+    "source_cefr": "B1",
+    "source_ielts_band": "5.0–5.5",
+    "difficulty_tier": "exam_hard",
+    "target_ielts_band": "6.5–7.0",
+    "prep_seconds": 30,
+    "recommended_speed": 1.0,
+    "total_questions": 10,
+    "created_at": "2026-12-29T11:50:00+00:00",
+    "sections": [
+      {
+        "id": "sec-completion",
+        "title": "Questions 1–4 · Note Completion",
+        "type": "completion",
+        "instruction": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-1",
+            "number": 1,
+            "type": "completion",
+            "prompt": "International assessment results for 15-year-olds have been declining continuously since ________.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "2012"
+            ],
+            "evidence_sentence_ids": [
+              "s-0014-b50b1e"
+            ],
+            "evidence_start": 38.97,
+            "evidence_end": 48.03,
+            "synonym_map": [
+              "big international test → international assessment",
+              "have got worse → have been declining"
+            ],
+            "distractor_note": "注意区分测试年龄 15-year-olds 与起始年份 2012。",
+            "explanation_zh": "原声提到自 2012 年以来，这项面向 15 岁学生的国际大型测试成绩一直在下滑。"
+          },
+          {
+            "id": "q-2",
+            "number": 2,
+            "type": "completion",
+            "prompt": "Long-term average PISA results have fallen across all ________ nations that joined the programme from its launch.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "30",
+              "thirty"
+            ],
+            "evidence_sentence_ids": [
+              "s-0028-95564c"
+            ],
+            "evidence_start": 118.75,
+            "evidence_end": 127.95,
+            "synonym_map": [
+              "countries → nations",
+              "since the beginning → from its launch",
+              "going down → fallen"
+            ],
+            "distractor_note": "前两句连续出现 three years 和 25 years ago 两个数字干扰项，30 才是自项目启动以来参与的国家数。",
+            "explanation_zh": "原声明确指出在从最初就参与的 30 个国家中，平均分全部呈下降趋势。"
+          },
+          {
+            "id": "q-3",
+            "number": 3,
+            "type": "completion",
+            "prompt": "According to Professor Amy Orban, the pandemic caused severe ________ not only through school closures but also within households and wider communities.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "disruption",
+              "disruptions"
+            ],
+            "evidence_sentence_ids": [
+              "s-0034-3945fa"
+            ],
+            "evidence_start": 148.19,
+            "evidence_end": 157.05,
+            "synonym_map": [
+              "COVID → the pandemic",
+              "massive → severe",
+              "family and society → households and wider communities"
+            ],
+            "distractor_note": "注意名词词性，不要误填后面的 closures。",
+            "explanation_zh": "剑桥大学教授 Amy Orban 指出疫情在停课、家庭和社会层面造成了巨大中断（disruption）。"
+          },
+          {
+            "id": "q-4",
+            "number": 4,
+            "type": "completion",
+            "prompt": "One hypothesis suggests that substituting traditional ________ and notebooks with digital devices in classrooms may directly lower attainment.",
+            "word_limit": 1,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "textbooks"
+            ],
+            "evidence_sentence_ids": [
+              "s-0042-02e7f6"
+            ],
+            "evidence_start": 186.69,
+            "evidence_end": 196.47,
+            "synonym_map": [
+              "theory → hypothesis",
+              "replacing → substituting",
+              "laptops and tablets → digital devices",
+              "affect test scores → lower attainment"
+            ],
+            "distractor_note": "注意复数 -s；notebooks 已出现在题干中，空格对应并列的 textbooks。",
+            "explanation_zh": "原声提到用笔记本电脑和平板替代传统课本（textbooks）与笔记本，可能直接影响考试成绩。"
+          }
+        ]
+      },
+      {
+        "id": "sec-mcq",
+        "title": "Questions 5–7 · Multiple Choice",
+        "type": "mcq_single",
+        "instruction": "Choose the correct letter, A, B, C or D. For Question 7, choose TWO letters, A–E.",
+        "shared_options": [],
+        "questions": [
+          {
+            "id": "q-5",
+            "number": 5,
+            "type": "mcq_single",
+            "prompt": "Why does Andreas Schleicher reject the conclusion that overall education quality is deteriorating?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Test results in science and mathematics have recently improved significantly."
+              },
+              {
+                "label": "B",
+                "text": "The sharpest decline is concentrated in reading rather than evenly spread across all subjects."
+              },
+              {
+                "label": "C",
+                "text": "Fewer countries have participated in PISA assessments since the pandemic."
+              },
+              {
+                "label": "D",
+                "text": "Screen-based testing formats have made maths questions unusually easy."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0046-28f500",
+              "s-0047-2bbf5a",
+              "s-0048-164f6b"
+            ],
+            "evidence_start": 208.35,
+            "evidence_end": 217.63,
+            "synonym_map": [
+              "the same decline in all subject areas → evenly spread across all subjects",
+              "steep drop really is in reading → sharpest decline is concentrated in reading"
+            ],
+            "distractor_note": "原声先假设了“如果所有学科同等下滑”，紧接着用 But that's not the case 反转，指出暴跌主要在阅读。",
+            "explanation_zh": "PISA 负责人 Andreas 表示并非全学科全面恶化，真正的断崖式下滑集中在阅读领域，故选 B。"
+          },
+          {
+            "id": "q-6",
+            "number": 6,
+            "type": "mcq_single",
+            "prompt": "Why is Singapore cited during the discussion about classroom technology?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "To show that banning laptops has raised reading standards dramatically."
+              },
+              {
+                "label": "B",
+                "text": "To prove that digital tools only help students in science subjects."
+              },
+              {
+                "label": "C",
+                "text": "To illustrate that heavy classroom tech use can coexist with top academic performance."
+              },
+              {
+                "label": "D",
+                "text": "To demonstrate that Asian schools started using PISA earlier than Europe."
+              }
+            ],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0057-1cc3f9",
+              "s-0058-533568",
+              "s-0059-f0b200"
+            ],
+            "evidence_start": 258.41,
+            "evidence_end": 273.55,
+            "synonym_map": [
+              "some of the best test scores in all subjects → top academic performance",
+              "use technology in class more than almost anyone else → heavy classroom tech use"
+            ],
+            "distractor_note": "注意转折引出反例：新加坡课堂科技使用率极高，但各科成绩依然名列前茅，用来反驳“屏幕必然导致退步”。",
+            "explanation_zh": "主持人引用新加坡反例说明高频率课堂科技使用与顶尖学业成绩可以并存，故选 C。"
+          },
+          {
+            "id": "q-7",
+            "number": 7,
+            "type": "mcq_multi",
+            "prompt": "Which TWO points are confirmed in the final part of the programme?",
+            "word_limit": null,
+            "options": [
+              {
+                "label": "A",
+                "text": "Banning school devices could still leave teenagers using phones endlessly at home."
+              },
+              {
+                "label": "B",
+                "text": "Around 500,000 teenagers worldwide sit the PISA assessment."
+              },
+              {
+                "label": "C",
+                "text": "Approximately 750,000 students globally participate in the PISA test."
+              },
+              {
+                "label": "D",
+                "text": "Jade Bowler supports a total prohibition on smartphones both at home and in school."
+              },
+              {
+                "label": "E",
+                "text": "The presenters conclude that Gen Z has permanently lost intellectual capacity."
+              }
+            ],
+            "select_count": 2,
+            "correct_answers": [
+              "A",
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0062-cdc842",
+              "s-0063-efde54",
+              "s-0064-2eaca1",
+              "s-0073-e36e17",
+              "s-0074-42e62d"
+            ],
+            "evidence_start": 283.91,
+            "evidence_end": 359.56,
+            "synonym_map": [
+              "blanket ban on technology at schools → banning school devices",
+              "scroll for the next eight hours → using phones endlessly",
+              "take the PISA assessment → participate in the PISA test"
+            ],
+            "distractor_note": "典型雅思真题陷阱：B 项 500,000 是 Georgie 猜错的答案，正确答案是 Phil 揭晓的 750,000（C 项）。",
+            "explanation_zh": "Jade 指出即使校园全面禁用科技，青少年回家仍会无休止刷手机（A）；节目结尾揭晓全球约 75 万名学生参加 PISA（C）。"
+          }
+        ]
+      },
+      {
+        "id": "sec-matching",
+        "title": "Questions 8–10 · Matching",
+        "type": "matching",
+        "instruction": "Which description (A–E) best matches each expression below? Write the correct letter, A–E.",
+        "shared_options": [
+          {
+            "label": "A",
+            "text": "A gradual improvement in classroom standards over several decades"
+          },
+          {
+            "label": "B",
+            "text": "An unmistakable issue that people are reluctant to confront openly"
+          },
+          {
+            "label": "C",
+            "text": "A complete prohibition that stops everyone from engaging in an activity"
+          },
+          {
+            "label": "D",
+            "text": "Browsing online content continuously without any clear stopping point"
+          },
+          {
+            "label": "E",
+            "text": "A brief technical fault that interrupts an online examination"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q-8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "The elephant in the room",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "B"
+            ],
+            "evidence_sentence_ids": [
+              "s-0076-89ebe3"
+            ],
+            "evidence_start": 369.36,
+            "evidence_end": 377.0,
+            "synonym_map": [
+              "obvious → unmistakable",
+              "nobody is talking about → reluctant to confront openly"
+            ],
+            "distractor_note": "注意区分 B（显而易见却避而不谈的问题）与 E（短暂技术故障）。",
+            "explanation_zh": "原声解释 the elephant in the room 指显而易见但大家不愿谈论的事情，对应 B。"
+          },
+          {
+            "id": "q-9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "A blanket ban",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "C"
+            ],
+            "evidence_sentence_ids": [
+              "s-0079-e9bc6b"
+            ],
+            "evidence_start": 382.9,
+            "evidence_end": 387.2,
+            "synonym_map": [
+              "completely stopping → complete prohibition"
+            ],
+            "distractor_note": "选项 A 与 E 为无关干扰描述。",
+            "explanation_zh": "原声解释 a blanket ban 指全面禁止某事，对应 C。"
+          },
+          {
+            "id": "q-10",
+            "number": 10,
+            "type": "matching",
+            "prompt": "Scrolling",
+            "word_limit": null,
+            "options": [],
+            "select_count": 1,
+            "correct_answers": [
+              "D"
+            ],
+            "evidence_sentence_ids": [
+              "s-0080-bc605e"
+            ],
+            "evidence_start": 387.2,
+            "evidence_end": 393.32,
+            "synonym_map": [
+              "look at the internet with no limits or end → browsing online content continuously without any clear stopping point"
+            ],
+            "distractor_note": "注意听出 with no limits or end 与 without any clear stopping point 的同义替换。",
+            "explanation_zh": "原声解释 scroll 指无止境地浏览网络内容，对应 D。"
+          }
+        ]
+      }
+    ]
+  },
+  "last_submission": null
+}

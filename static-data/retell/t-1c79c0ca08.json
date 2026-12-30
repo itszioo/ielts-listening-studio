@@ -1,0 +1,224 @@
+{
+  "rubric": {
+    "track_id": "t-1c79c0ca08",
+    "track_title": "Is Gen Z getting less intelligent?",
+    "engine": "pro",
+    "topic_zh": "Z 世代 PISA 国际测试成绩自 2012 年起持续下滑的原因探讨：疫情停课、课堂电子设备与阅读暴跌、新加坡反例以及校园禁令的局限性",
+    "recommended_words_min": 70,
+    "recommended_words_max": 160,
+    "key_points": [
+      {
+        "id": "kp-1",
+        "order": 1,
+        "title_zh": "2012 年以来 15 岁学生 PISA 成绩持续下滑",
+        "cue_zh": "说明 Z 世代参加的 PISA 国际测试覆盖阅读、数学和科学，30 个初始参与国平均分自 2012 年起都在下降。",
+        "cue_en": "Since 2012, average PISA scores across 30 original countries have fallen.",
+        "keyword_groups": [
+          [
+            "pisa",
+            "test",
+            "assessment",
+            "scores",
+            "gen z",
+            "15-year-olds"
+          ],
+          [
+            "2012",
+            "30",
+            "falling",
+            "declining",
+            "worse",
+            "going down"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0014-b50b1e",
+          "s-0017-99ced5",
+          "s-0028-95564c"
+        ],
+        "evidence_start": 38.97,
+        "evidence_end": 127.95
+      },
+      {
+        "id": "kp-2",
+        "order": 2,
+        "title_zh": "新冠疫情造成学校停课与社会层面中断",
+        "cue_zh": "提及剑桥教授 Amy Orban 指出疫情带来停课以及家庭和社会上的巨大中断（disruption）。",
+        "cue_en": "Professor Amy Orban notes COVID caused massive disruption through school closures.",
+        "keyword_groups": [
+          [
+            "covid",
+            "pandemic"
+          ],
+          [
+            "disruption",
+            "school closures",
+            "closures",
+            "family",
+            "society",
+            "amy orban",
+            "cambridge"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0032-41614c",
+          "s-0033-a0a090",
+          "s-0034-3945fa"
+        ],
+        "evidence_start": 136.15,
+        "evidence_end": 157.05
+      },
+      {
+        "id": "kp-3",
+        "order": 3,
+        "title_zh": "电子设备替代纸质课本，阅读领域出现断崖下跌",
+        "cue_zh": "说明科技是“房间里的大象”，PISA 负责人指出并非所有学科都在恶化，最陡峭下滑集中在阅读。",
+        "cue_en": "Technology is called 'the elephant in the room', and the steep drop is mainly in reading.",
+        "keyword_groups": [
+          [
+            "technology",
+            "laptops",
+            "tablets",
+            "textbooks",
+            "screens",
+            "digital",
+            "elephant in the room"
+          ],
+          [
+            "reading",
+            "steep drop",
+            "deteriorating",
+            "andreas"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0042-02e7f6",
+          "s-0045-cf390b",
+          "s-0046-28f500",
+          "s-0048-164f6b"
+        ],
+        "evidence_start": 186.69,
+        "evidence_end": 217.63
+      },
+      {
+        "id": "kp-4",
+        "order": 4,
+        "title_zh": "新加坡反例：高频率课堂用科技仍保持顶尖成绩",
+        "cue_zh": "强调新加坡学生课堂科技使用率极高，却在所有科目拿到全球最顶尖成绩之一。",
+        "cue_en": "Singapore serves as a counterexample with heavy classroom tech use and top scores.",
+        "keyword_groups": [
+          [
+            "singapore"
+          ],
+          [
+            "best",
+            "top",
+            "high",
+            "technology",
+            "screens",
+            "use technology"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0057-1cc3f9",
+          "s-0058-533568",
+          "s-0059-f0b200"
+        ],
+        "evidence_start": 258.41,
+        "evidence_end": 273.55
+      },
+      {
+        "id": "kp-5",
+        "order": 5,
+        "title_zh": "校园全面禁用科技的效果有限，全球 75 万人参考",
+        "cue_zh": "提到即使学校实行全面禁令，学生回家仍可连续刷手机八小时；并揭晓全球约 75 万学生参加 PISA。",
+        "cue_en": "A blanket ban at school cannot stop teens scrolling at home; 750,000 take PISA.",
+        "keyword_groups": [
+          [
+            "blanket ban",
+            "ban",
+            "banning",
+            "schools"
+          ],
+          [
+            "home",
+            "scroll",
+            "scrolling",
+            "phone",
+            "eight hours",
+            "750,000",
+            "750000"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0062-cdc842",
+          "s-0063-efde54",
+          "s-0064-2eaca1",
+          "s-0074-42e62d"
+        ],
+        "evidence_start": 283.91,
+        "evidence_end": 359.56
+      }
+    ],
+    "target_vocab": [
+      {
+        "term": "disruption",
+        "meaning_zh": "中断；扰乱",
+        "variants": [
+          "disruption",
+          "disruptions"
+        ]
+      },
+      {
+        "term": "the elephant in the room",
+        "meaning_zh": "显而易见却避而不谈的问题",
+        "variants": [
+          "elephant in the room"
+        ]
+      },
+      {
+        "term": "deteriorating",
+        "meaning_zh": "恶化；变差",
+        "variants": [
+          "deteriorating",
+          "deteriorate",
+          "deteriorated"
+        ]
+      },
+      {
+        "term": "steep drop",
+        "meaning_zh": "骤降；断崖式下跌",
+        "variants": [
+          "steep drop",
+          "sharp drop"
+        ]
+      },
+      {
+        "term": "blanket ban",
+        "meaning_zh": "全面禁令",
+        "variants": [
+          "blanket ban"
+        ]
+      },
+      {
+        "term": "scroll",
+        "meaning_zh": "无止境刷手机/浏览网络",
+        "variants": [
+          "scroll",
+          "scrolling",
+          "scrolls"
+        ]
+      }
+    ],
+    "model_summary_en": "This episode investigates why Gen Z's international PISA test scores have been declining since 2012 across all 30 countries involved from the start, with around 750,000 students taking the assessment worldwide. First, Professor Amy Orban notes that COVID-19 caused massive disruption through school closures as well as challenges in families and society. However, because scores fell before the pandemic, experts also point to technology as the elephant in the room—specifically replacing textbooks and notebooks with laptops and tablets. PISA director Andreas Schleicher clarifies that overall education is not deteriorating equally; instead, the steep drop is concentrated in reading. Nevertheless, Singapore challenges the idea that screens alone are to blame, since its students use technology heavily yet achieve top scores. Finally, a blanket ban in schools might have limited impact because teenagers can still go home and scroll on their phones for hours.",
+    "model_summary_zh": "本期节目探讨为何 Z 世代的国际 PISA 测试成绩自 2012 年起在全部 30 个初始参与国持续下滑（全球约 75 万名学生参加）。首先，剑桥大学 Amy Orban 教授指出疫情停课给学业、家庭和社会带来了巨大中断。不过由于成绩在疫情前已下跌，专家又把科技称为“房间里的大象”，即电子设备替代纸质课本可能产生影响。PISA 负责人 Andreas 表示并非所有学科都在全面恶化，真正的断崖式下滑集中在阅读。但新加坡反例证明屏幕并非唯一元凶，该国学生课堂高频使用科技却依然名列前茅。最后节目指出，即使校园实行全面禁令，青少年回家仍可能无休止刷手机，因此单靠禁令难以根治。",
+    "created_at": "2026-12-30T07:50:00+00:00"
+  },
+  "last_result": null,
+  "history_count": 0
+}

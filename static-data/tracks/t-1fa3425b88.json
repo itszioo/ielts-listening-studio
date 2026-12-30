@@ -1,0 +1,2293 @@
+{
+  "id": "t-1fa3425b88",
+  "title": "What makes a good gift?",
+  "collection": "BBC 6 Minute English",
+  "accent": "",
+  "filename": "t-1fa3425b88.mp3",
+  "original_filename": "What makes a good gift?.mp3",
+  "source_url": "",
+  "duration": 510.171,
+  "model": "small.en",
+  "device_used": "cuda (float16)",
+  "difficulty": {
+    "version": 2,
+    "cefr": "B2",
+    "score": 44.9,
+    "ielts_band": "6.0–6.5",
+    "wpm": 170.3,
+    "avg_sentence_words": 12.8,
+    "advanced_vocab_ratio": 5.4,
+    "lexical_diversity": 0.804,
+    "sentence_distribution": {
+      "A2": 24,
+      "B1": 31,
+      "B2": 15,
+      "C1": 0,
+      "C2": 0
+    },
+    "summary": "语速适中偏快（170 词/分），以日常高频词为主，整体约 B2（参考雅思 6.0–6.5）。"
+  },
+  "ads_analyzed": true,
+  "completed": false,
+  "completed_at": null,
+  "created_at": "2026-12-29T07:07:43.750201+00:00",
+  "updated_at": "2026-12-29T10:57:57.781176+00:00",
+  "sentences": [
+    {
+      "id": "s-0001-2904b1",
+      "start": 0.0,
+      "end": 3.62,
+      "text": "This BBC podcast is supported by ads outside the UK.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0002-d1e457",
+      "start": 6.13,
+      "end": 12.63,
+      "text": "Right now, people are exploring some of the biggest open questions in science, health, and the natural world with Claude.",
+      "cefr": "B2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0003-459d79",
+      "start": 13.19,
+      "end": 17.25,
+      "text": "They bring the curiosity and the expertise, but Claude helps them go further.",
+      "cefr": "B2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0004-d62d12",
+      "start": 17.79,
+      "end": 22.01,
+      "text": "Claude is the AI for problem solvers, and it works through the hard parts with you.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0005-1e6851",
+      "start": 22.45,
+      "end": 27.67,
+      "text": "For problems worth solving, get started with Claude at Claude.ai slash get started.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0006-eb2ce7",
+      "start": 28.15,
+      "end": 30.75,
+      "text": "You know that idea you can't stop thinking about.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0007-e370e6",
+      "start": 31.45,
+      "end": 33.19,
+      "text": "The one you want to turn into a business.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0008-fcdac3",
+      "start": 34.25,
+      "end": 35.13,
+      "text": "It's time.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0009-ca7d56",
+      "start": 35.99,
+      "end": 41.39,
+      "text": "Shopify has everything you need to launch your website fast and sell everywhere customers shop.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0010-c090a3",
+      "start": 41.81,
+      "end": 44.11,
+      "text": "We just made it live and it's already sold out.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0011-ab200d",
+      "start": 45.29,
+      "end": 50.09,
+      "text": "Join millions of Shopify merchants who have turned their ideas into businesses.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0012-2293b0",
+      "start": 52.95,
+      "end": 55.47,
+      "text": "Start your free trial at Shopify.com.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片头广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0013-eb60a1",
+      "start": 58.92,
+      "end": 59.24,
+      "text": "Hello.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0014-4d64ee",
+      "start": 59.76,
+      "end": 62.92,
+      "text": "Welcome to 6 Minute English from BBC Learning English.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0015-ab03b2",
+      "start": 63.24,
+      "end": 63.7,
+      "text": "I'm Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0016-21732e",
+      "start": 63.9,
+      "end": 64.64,
+      "text": "And I'm Becca.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0017-7267af",
+      "start": 65.06,
+      "end": 68.0,
+      "text": "Did you know that you can find a video version of this podcast?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0018-c8d240",
+      "start": 68.6,
+      "end": 71.7,
+      "text": "Find it at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0019-ec7bd0",
+      "start": 72.14,
+      "end": 73.72,
+      "text": "Phil, I have news for you.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0020-fc44a2",
+      "start": 73.98,
+      "end": 75.3,
+      "text": "It's Christmas.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0021-03f4b6",
+      "start": 76.32,
+      "end": 83.52,
+      "text": "And when it comes to Christmas gifts, Phil, do you prefer a surprise gift or something that you've asked for?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0022-30871e",
+      "start": 83.52,
+      "end": 84.26,
+      "text": "Okay.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0023-611422",
+      "start": 84.42,
+      "end": 89.22,
+      "text": "So when I was a kid, I used to put everything on a list and I wanted that.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0024-480f38",
+      "start": 89.64,
+      "end": 92.06,
+      "text": "But now I'd much rather have a surprise.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0025-b72ae4",
+      "start": 92.58,
+      "end": 98.94,
+      "text": "Buying gifts can be stressful, but it can also be great to watch someone open a gift you've bought them to see their reaction.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0026-8c5c4e",
+      "start": 99.64,
+      "end": 108.02,
+      "text": "Today on 6 Minute English, we'll be talking about the psychology behind the perfect gift and asking what makes a good gift.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0027-13fe15",
+      "start": 110.3,
+      "end": 113.24,
+      "text": "Okay, Phil, as always, we'll start with a quiz question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0028-143efa",
+      "start": 113.96,
+      "end": 123.96,
+      "text": "True or false, people prefer to receive an object, like a pair of socks, as a gift rather than an experience, like concert tickets.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0029-04d3a2",
+      "start": 124.72,
+      "end": 125.52,
+      "text": "I'm saying false.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0030-7dd81f",
+      "start": 125.98,
+      "end": 126.44,
+      "text": "Okay.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0031-9e34e9",
+      "start": 126.72,
+      "end": 129.66,
+      "text": "Well, if you listen carefully to this programme, you'll hear the answer.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0032-9c0310",
+      "start": 130.56,
+      "end": 138.66,
+      "text": "So, Becca, I think to decide what makes the perfect gift, we really need to think about why people buy gifts in the first place, don't we?",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0033-3a6595",
+      "start": 138.66,
+      "end": 139.34,
+      "text": "Yes.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0034-e02adb",
+      "start": 140.22,
+      "end": 143.14,
+      "text": "Researchers have found two main goals for buying gifts.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0035-07669d",
+      "start": 143.8,
+      "end": 148.74,
+      "text": "Firstly, of course, we want to make sure that the person we're buying the gift for will be happy.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0036-070579",
+      "start": 149.44,
+      "end": 153.04,
+      "text": "And secondly, we want to strengthen our relationship with them.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0037-d2ad52",
+      "start": 153.54,
+      "end": 160.12,
+      "text": "And this is often about giving a thoughtful gift, perhaps a surprise that they won't expect and haven't asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0038-0322c6",
+      "start": 160.2,
+      "end": 161.34,
+      "text": "Are we good at doing this?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0039-d1f756",
+      "start": 162.08,
+      "end": 170.42,
+      "text": "Well, the problem is that sometimes by trying to be thoughtful and buying surprise presents, we get people gifts they don't actually want.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0040-5b84a5",
+      "start": 171.32,
+      "end": 176.4,
+      "text": "It's sad to say, but research shows people are often happier with gifts that they've asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0041-72690f",
+      "start": 177.34,
+      "end": 184.6,
+      "text": "Francesca Gino of Harvard Business School told BBC Radio Falls, more or less, about her research into wedding gifts.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0042-98cc27",
+      "start": 185.14,
+      "end": 190.98,
+      "text": "She asked married couples whether they preferred surprise gifts or gifts that they had asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0043-0e0227",
+      "start": 191.58,
+      "end": 199.12,
+      "text": "And she also asked the wedding guests who bought the gifts, the givers, how much they thought the couple would like them.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0044-2d806c",
+      "start": 199.62,
+      "end": 205.78,
+      "text": "And what we found is that gift recipients preferred gifts on their list quite strongly.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0045-b26895",
+      "start": 206.18,
+      "end": 219.06,
+      "text": "However, the givers tended to wrongly assume that unsolicited gifts, so those that were not part of the registry or the wish list, would be considered more thoughtful and considerate.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0046-722637",
+      "start": 219.4,
+      "end": 226.52,
+      "text": "Francesca says recipients, that's people receiving gifts, preferred gifts they had asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0047-60e4d6",
+      "start": 227.14,
+      "end": 232.0,
+      "text": "That's right, but the givers believed that unsolicited gifts were more thoughtful.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0048-d5c73a",
+      "start": 232.52,
+      "end": 236.1,
+      "text": "If something is unsolicited, it hasn't been asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0049-c2f5e9",
+      "start": 236.52,
+      "end": 247.94,
+      "text": "The study shows people believe buying a gift not on someone's wish list is more thoughtful and considerate, but actually it's less appreciated by the recipient.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0050-5171d9",
+      "start": 248.48,
+      "end": 253.32,
+      "text": "A wish list is a list of wants, sometimes, that are not possible.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0051-c0b1cc",
+      "start": 254.12,
+      "end": 258.16,
+      "text": "And so, Becca, is there anything else in the research about buying a good gift?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0052-116751",
+      "start": 259.16,
+      "end": 261.72,
+      "text": "Well, the type of gift matters too, Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0053-df7dfd",
+      "start": 262.58,
+      "end": 272.68,
+      "text": "Studies show that people are happier when they receive experiences, so tickets for concerts or museums, than when they receive objects, like a pair of socks, for example.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0054-522985",
+      "start": 273.4,
+      "end": 282.76,
+      "text": "Francesca Juneau explains to Tim Harford, host of BBC Radio 4's More or Less, that giving someone an experience is more effective.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0055-5e3103",
+      "start": 302.68,
+      "end": 310.42,
+      "text": "People like experiences, but it's difficult to wrap an experience, so we give the gift of unwanted stuff instead.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0056-9ce302",
+      "start": 311.56,
+      "end": 316.26,
+      "text": "We heard earlier that we often give gifts to strengthen our relationship with someone.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0057-d9e36d",
+      "start": 316.92,
+      "end": 322.88,
+      "text": "Well, Francesca says that giving someone an experience can lead to a stronger bond with them.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0058-eefd1e",
+      "start": 323.26,
+      "end": 326.28,
+      "text": "This means a strong close relationship with them.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0059-a7eef5",
+      "start": 327.29,
+      "end": 336.57,
+      "text": "Experiences can help build relationships better than material gifts, and material here means physical, that you can touch or hold.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0060-92c419",
+      "start": 337.47,
+      "end": 345.45,
+      "text": "But, as host Tim points out, it's difficult to wrap an experience, and to wrap a gift is to cover it, usually with paper,",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0061-403815",
+      "start": 345.77,
+      "end": 347.79,
+      "text": "so that it can be opened by the recipient.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0062-b69596",
+      "start": 348.73,
+      "end": 354.29,
+      "text": "So, Phil, does that make you feel more or less confident about the Christmas gifts that you bought this year?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0063-75e27c",
+      "start": 354.29,
+      "end": 356.51,
+      "text": "I think I've got it covered.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0064-82dbd8",
+      "start": 356.85,
+      "end": 358.17,
+      "text": "I think they'll be good.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0065-7bff3b",
+      "start": 358.87,
+      "end": 358.97,
+      "text": "Fantastic.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0066-f01e4e",
+      "start": 359.43,
+      "end": 371.25,
+      "text": "Well, I think it's time to reveal the answer to this week's quiz question, and I asked you, true or false, people prefer to receive an object rather than an experience.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0067-78e52d",
+      "start": 372.19,
+      "end": 374.97,
+      "text": "Okay, well, I definitely prefer an experience.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0068-a42980",
+      "start": 375.47,
+      "end": 377.69,
+      "text": "I think everyone is like me, so I'm going to say it's false.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0069-734a04",
+      "start": 378.19,
+      "end": 381.83,
+      "text": "Well, you were listening very carefully, Phil, because you are correct, it is false.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0070-ad7bb1",
+      "start": 382.39,
+      "end": 385.25,
+      "text": "People prefer to receive experiences as gifts.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0071-7bccb3",
+      "start": 387.59,
+      "end": 388.87,
+      "text": "Okay, time to recap.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0072-fc8ab2",
+      "start": 389.45,
+      "end": 392.61,
+      "text": "A recipient is someone who receives something, like a gift.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0073-223d5d",
+      "start": 393.45,
+      "end": 395.81,
+      "text": "Unsolicited means not asked for.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0074-578742",
+      "start": 396.59,
+      "end": 400.03,
+      "text": "A wish list is a list of things that you want people to buy you.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0075-dc36f4",
+      "start": 400.41,
+      "end": 403.37,
+      "text": "A bond is a close relationship with someone.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0076-e9c823",
+      "start": 404.11,
+      "end": 407.57,
+      "text": "Material gifts are physical gifts that you can touch or hold.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0077-850263",
+      "start": 407.57,
+      "end": 416.79,
+      "text": "And when we buy a gift, we often wrap it, which means cover the gift, usually with colourful paper that might look a bit like my jumper,",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0078-cd9adf",
+      "start": 417.15,
+      "end": 419.01,
+      "text": "so the recipient can open it.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0079-775061",
+      "start": 419.47,
+      "end": 431.97,
+      "text": "Yes, and don't forget that you can watch the video version of this podcast to see Phil's beautiful Christmas jumper and get a free worksheet over on our website, bbclearningenglish.com.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0080-d07381",
+      "start": 432.17,
+      "end": 434.55,
+      "text": "Thanks for joining us, and goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0081-1f48ce",
+      "start": 434.99,
+      "end": 435.41,
+      "text": "Goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0082-68b2a8",
+      "start": 435.81,
+      "end": 436.51,
+      "text": "And Merry Christmas.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0083-b642cb",
+      "start": 437.64,
+      "end": 438.92,
+      "text": "Got another six minutes?",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0084-0f8018",
+      "start": 439.34,
+      "end": 441.8,
+      "text": "We have lots more to help you with your English.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0085-aebf21",
+      "start": 442.34,
+      "end": 450.9,
+      "text": "Try Real Easy English to learn from natural English conversations, or learn some English from the biggest news stories from around the world.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0086-366b11",
+      "start": 451.4,
+      "end": 459.32,
+      "text": "Search BBC Learning English in your podcast app to find our other programmes, or find much more at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0087-56a587",
+      "start": 461.13,
+      "end": 468.67,
+      "text": "Right now, people are exploring some of the biggest open questions in science, health and the natural world with Claude.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0088-6ebabf",
+      "start": 469.21,
+      "end": 473.91,
+      "text": "They bring the curiosity and the expertise, but Claude helps them go further.",
+      "cefr": "B2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0089-3bf463",
+      "start": 474.65,
+      "end": 479.13,
+      "text": "Claude is the AI for problem solvers, and it works through the hard parts with you.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0090-7f3416",
+      "start": 479.57,
+      "end": 483.17,
+      "text": "So if there's a question you can't let go of, dig through it with Claude.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0091-0cfe02",
+      "start": 483.71,
+      "end": 489.73,
+      "text": "An astrophysicist at Anthropic worked with Claude to build the first complete map of the sky in ultraviolet light.",
+      "cefr": "B2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0092-2419b4",
+      "start": 490.05,
+      "end": 495.75,
+      "text": "About a third of that sky had never been observed in UV, so Claude helped predict what's there.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0093-0138d3",
+      "start": 496.35,
+      "end": 502.05,
+      "text": "For problems worth solving, get started with Claude at claud.ai slash get started.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0094-8431e8",
+      "start": 502.59,
+      "end": 507.53,
+      "text": "That's claud.ai slash get started, and check out Claude Pro to go further.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    }
+  ]
+}

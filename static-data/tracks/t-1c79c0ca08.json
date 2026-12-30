@@ -1,0 +1,2029 @@
+{
+  "id": "t-1c79c0ca08",
+  "title": "Is Gen Z getting less intelligent?",
+  "collection": "BBC 6 Minute English",
+  "accent": "",
+  "filename": "t-1c79c0ca08.mp3",
+  "original_filename": "Is Gen Z getting less intelligent?.mp3",
+  "source_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppzxv4.mp3",
+  "duration": 402.495,
+  "model": "large-v3-turbo",
+  "device_used": "cuda (float16)",
+  "difficulty": {
+    "version": 2,
+    "cefr": "B1",
+    "score": 38.9,
+    "ielts_band": "5.0–5.5",
+    "wpm": 153.6,
+    "avg_sentence_words": 11.2,
+    "advanced_vocab_ratio": 4.9,
+    "lexical_diversity": 0.837,
+    "sentence_distribution": {
+      "A2": 41,
+      "B1": 34,
+      "B2": 8,
+      "C1": 0,
+      "C2": 0
+    },
+    "summary": "语速适中偏快（154 词/分），以日常高频词为主，整体约 B1（参考雅思 5.0–5.5）。"
+  },
+  "ads_analyzed": true,
+  "completed": false,
+  "completed_at": null,
+  "created_at": "2026-12-29T11:18:21.069665+00:00",
+  "updated_at": "2026-12-29T11:18:21.080583+00:00",
+  "sentences": [
+    {
+      "id": "s-0001-25b672",
+      "start": 0.0,
+      "end": 0.26,
+      "text": "Hello.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0002-00d32c",
+      "start": 0.64,
+      "end": 4.08,
+      "text": "Welcome to 6 Minute English from BBC Learning English.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0003-7d2dc9",
+      "start": 4.22,
+      "end": 4.98,
+      "text": "I'm Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0004-055f3c",
+      "start": 5.26,
+      "end": 6.18,
+      "text": "And I'm Georgie.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0005-a48024",
+      "start": 6.44,
+      "end": 10.14,
+      "text": "Did you know that you can now watch a video version of this podcast?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0006-df6be0",
+      "start": 10.3,
+      "end": 13.06,
+      "text": "Find it at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0007-1c148e",
+      "start": 15.91,
+      "end": 16.79,
+      "text": "Hi, Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0008-dc7955",
+      "start": 17.01,
+      "end": 17.75,
+      "text": "Hi, Georgie.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0009-b1ac7b",
+      "start": 18.49,
+      "end": 21.95,
+      "text": "Georgie, how do you find tests and exams?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0010-dd14be",
+      "start": 22.39,
+      "end": 29.73,
+      "text": "Well, it's been a while since I've taken an exam, but when I was at school I was a bit of a nerd, so I actually quite enjoyed exams.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0011-550e80",
+      "start": 29.73,
+      "end": 30.77,
+      "text": "You know what?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0012-a3939d",
+      "start": 30.91,
+      "end": 31.65,
+      "text": "Me too.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0013-188237",
+      "start": 31.91,
+      "end": 38.63,
+      "text": "But let's talk about Gen Z. Something is going on with Gen Z's test scores.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0014-b50b1e",
+      "start": 38.97,
+      "end": 48.03,
+      "text": "Since 2012, when this generation were at school, results of a big international test of 15 -year -olds have got worse.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0015-f934a2",
+      "start": 48.55,
+      "end": 59.39,
+      "text": "Today on 6 Minute English, we'll be hearing about some reasons why test scores are falling and asking, is Gen Z getting less intelligent?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0016-d03661",
+      "start": 61.11,
+      "end": 65.15,
+      "text": "Well, speaking of tests, we'll start with our quiz question.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0017-99ced5",
+      "start": 65.39,
+      "end": 71.89,
+      "text": "We're looking at some data from the Programme for International Students Assessment, or PISA.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0018-addb7f",
+      "start": 72.15,
+      "end": 77.19,
+      "text": "But how many 15 -year -olds around the world take this assessment?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0019-64f129",
+      "start": 87.25,
+      "end": 92.55,
+      "text": "Phil, I'm not feeling too confident about this one.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0020-b176d8",
+      "start": 92.67,
+      "end": 93.37,
+      "text": "I might fail.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0021-278127",
+      "start": 93.57,
+      "end": 95.79,
+      "text": "I'm going to go with B, 500,000.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0022-754d08",
+      "start": 95.99,
+      "end": 98.89,
+      "text": "Well, we'll find out at the end of the programme.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0023-f649d5",
+      "start": 99.33,
+      "end": 100.21,
+      "text": "OK, Phil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0024-a65957",
+      "start": 100.33,
+      "end": 103.49,
+      "text": "So you said that Gen Z's test scores have been falling.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0025-e49960",
+      "start": 103.79,
+      "end": 104.87,
+      "text": "Can you explain a bit more?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0026-b0d0c6",
+      "start": 104.87,
+      "end": 114.37,
+      "text": "OK, so every three years, 15 -year -olds around the world take tests in reading, maths and science.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0027-a0e864",
+      "start": 114.59,
+      "end": 118.41,
+      "text": "And the PISA test started 25 years ago.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0028-95564c",
+      "start": 118.75,
+      "end": 127.95,
+      "text": "And if you look at the average scores across the 30 countries that have been doing it since the beginning, they're all going down.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0029-faa8d1",
+      "start": 127.95,
+      "end": 130.37,
+      "text": "OK, so what is going on?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0030-c07c68",
+      "start": 130.49,
+      "end": 132.27,
+      "text": "Why are the test scores going down?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0031-2fea23",
+      "start": 132.51,
+      "end": 135.83,
+      "text": "Well, the reasons behind the scores are complicated.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0032-41614c",
+      "start": 136.15,
+      "end": 140.73,
+      "text": "But one factor that many experts point to is COVID.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0033-a0a090",
+      "start": 141.37,
+      "end": 147.73,
+      "text": "Professor Amy Orban from the University of Cambridge explained more to the BBC World Service.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0034-3945fa",
+      "start": 148.19,
+      "end": 157.05,
+      "text": "COVID was a massive disruption in our children's lives with school closures, as well as just disruptions in both the family and society.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0035-9c3ca8",
+      "start": 157.05,
+      "end": 161.75,
+      "text": "Amy reminds us that COVID was a big disruption for schoolchildren.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0036-88a6a0",
+      "start": 162.03,
+      "end": 166.51,
+      "text": "A disruption is something which stops someone from doing what they normally do.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0037-fc30c8",
+      "start": 167.05,
+      "end": 169.77,
+      "text": "OK, so COVID has likely impacted test scores.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0038-897d8c",
+      "start": 169.77,
+      "end": 175.31,
+      "text": "But you mentioned that the scores have been lower since 2012, several years before COVID.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0039-28a8e5",
+      "start": 175.55,
+      "end": 178.77,
+      "text": "So are there any other reasons for the fall in test scores?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0040-b1cc0a",
+      "start": 178.77,
+      "end": 183.77,
+      "text": "Well, there's been another big change impacting schoolchildren in that time.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0041-b9741d",
+      "start": 184.33,
+      "end": 186.27,
+      "text": "And that's the use of technology.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0042-02e7f6",
+      "start": 186.69,
+      "end": 196.47,
+      "text": "The theory is that replacing textbooks and notebooks with laptops and tablets in schools, it can directly affect test scores.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0043-4e1ce6",
+      "start": 196.81,
+      "end": 199.59,
+      "text": "Andreas Schleicher is the head of the PISA study.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0044-44068f",
+      "start": 199.59,
+      "end": 204.57,
+      "text": "And he thinks we may be seeing the impact of tech in the test results.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0045-cf390b",
+      "start": 204.57,
+      "end": 208.07,
+      "text": "The elephant in the room is technology itself.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0046-28f500",
+      "start": 208.35,
+      "end": 214.21,
+      "text": "If we would see the same decline in all subject areas, you might say, well, education is deteriorating.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0047-2bbf5a",
+      "start": 214.33,
+      "end": 215.19,
+      "text": "But that's not the case.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0048-164f6b",
+      "start": 215.37,
+      "end": 217.63,
+      "text": "The steep drop really is in reading.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0049-be35ee",
+      "start": 217.79,
+      "end": 223.89,
+      "text": "And the steep drop is along those lines that actually, you know, mark the digital world.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0050-6776e0",
+      "start": 224.19,
+      "end": 230.85,
+      "text": "Andreas calls technology the elephant in the room, meaning the obvious thing that people don't want to talk about.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0051-1db26b",
+      "start": 230.85,
+      "end": 231.85,
+      "text": "Right.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0052-0b7837",
+      "start": 232.13,
+      "end": 239.15,
+      "text": "Andreas says that it's not true that all education is deteriorating or getting worse.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0053-360143",
+      "start": 239.41,
+      "end": 245.87,
+      "text": "Andreas says there has been a steep drop, which means a big fall, in reading test scores in particular.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0054-ecd223",
+      "start": 246.25,
+      "end": 250.91,
+      "text": "And he believes this suggests that learning through screens could be behind the scores.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0055-be126b",
+      "start": 251.21,
+      "end": 255.81,
+      "text": "So, Phil, do experts believe that we should stop using technology in schools?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0056-b4a60e",
+      "start": 255.81,
+      "end": 258.03,
+      "text": "Well, it's complicated.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0057-1cc3f9",
+      "start": 258.41,
+      "end": 261.69,
+      "text": "Other evidence suggests that screens aren't the problem.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0058-533568",
+      "start": 261.97,
+      "end": 267.97,
+      "text": "If we look at Singapore, students there have some of the best test scores in all subjects.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0059-f0b200",
+      "start": 268.23,
+      "end": 273.55,
+      "text": "But they also say they use technology in class more than almost anyone else.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0060-51e2ff",
+      "start": 273.79,
+      "end": 278.57,
+      "text": "And of course, 15 -year -olds don't just use technology in schools.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0061-60133f",
+      "start": 278.83,
+      "end": 282.85,
+      "text": "Let's hear from Jade Bowler, an education content creator.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0062-cdc842",
+      "start": 283.91,
+      "end": 288.43,
+      "text": "Even if you were to just put a blanket ban on technology at schools,",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0063-efde54",
+      "start": 288.45,
+      "end": 295.69,
+      "text": "they will come home to environments where they can go on their phone for as long as they like, if they want to.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0064-2eaca1",
+      "start": 296.21,
+      "end": 303.47,
+      "text": "You know, they could literally come home after a day of not using tech and scroll for the next eight hours if they wanted to.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0065-abbced",
+      "start": 304.44,
+      "end": 309.74,
+      "text": "Jade talks about what might happen if there was a blanket ban on technology in schools.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0066-668c15",
+      "start": 309.74,
+      "end": 313.8,
+      "text": "A blanket ban is completely stopping people from doing something.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0067-894792",
+      "start": 314.14,
+      "end": 325.56,
+      "text": "Yes, and Jade points out that if technology in schools was banned, teenagers could scroll outside school, meaning they could look at the internet with no limits or end.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0068-9ac88a",
+      "start": 326.1,
+      "end": 329.82,
+      "text": "So, are Gen Z getting less intelligent?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0069-c7d1a1",
+      "start": 330.18,
+      "end": 333.56,
+      "text": "Well, their PISA test scores have got worse.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0070-462f11",
+      "start": 333.56,
+      "end": 339.42,
+      "text": "But, as we've heard, their education has been impacted by some big changes.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0071-7709d9",
+      "start": 340.34,
+      "end": 345.52,
+      "text": "OK, Phil, I think it's time we revealed whether I have failed this week's quiz question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0072-d93448",
+      "start": 345.7,
+      "end": 346.54,
+      "text": "Well, yes.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0073-e36e17",
+      "start": 346.54,
+      "end": 355.24,
+      "text": "I asked you how many people take the PISA assessment, and you said it was B, 500,000, which means you failed.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0074-42e62d",
+      "start": 355.48,
+      "end": 359.56,
+      "text": "Because it's C, 750,000.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0075-74685d",
+      "start": 359.56,
+      "end": 369.16,
+      "text": "OK, it's time to recap the vocabulary we learned in this programme, starting with disruption, which means stopping people doing what they normally do.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0076-89ebe3",
+      "start": 369.36,
+      "end": 377.0,
+      "text": "The expression, the elephant in the room, is used to refer to something that's obvious but nobody is talking about.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0077-4535a4",
+      "start": 377.22,
+      "end": 380.02,
+      "text": "If something deteriorates, it gets worse.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0078-7038f7",
+      "start": 380.24,
+      "end": 382.52,
+      "text": "A steep drop is a big fall.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0079-e9bc6b",
+      "start": 382.9,
+      "end": 387.2,
+      "text": "A blanket ban means completely stopping someone from doing something.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0080-bc605e",
+      "start": 387.2,
+      "end": 393.32,
+      "text": "And if someone scrolls, they look at the internet with no limits or end.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0081-e2a7eb",
+      "start": 393.66,
+      "end": 395.74,
+      "text": "Once again, our six minutes are up.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0082-286f96",
+      "start": 395.78,
+      "end": 397.66,
+      "text": "Thanks for joining us and goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0083-98fd3a",
+      "start": 398.04,
+      "end": 398.22,
+      "text": "Goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    }
+  ]
+}

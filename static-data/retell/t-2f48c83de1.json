@@ -1,0 +1,219 @@
+{
+  "rubric": {
+    "track_id": "t-2f48c83de1",
+    "track_title": "Is ignoring someone ever OK?",
+    "engine": "pro",
+    "topic_zh": "冷暴力断联（Ghosting）的心理伤害、听众 Steph 的亲身经历、施联者认为「更安全」的心理动因，以及冷暴力与直接拒绝的恢复对比",
+    "recommended_words_min": 70,
+    "recommended_words_max": 160,
+    "key_points": [
+      {
+        "id": "kp-1",
+        "order": 1,
+        "title_zh": "Ghosting 的常见场景与不确定感伤害",
+        "cue_zh": "说明冷暴力不仅出现在约会软件与恋爱中，朋友间也会发生；因无明显争吵让人摸不清头脑。",
+        "cue_en": "Ghosting happens on dating apps and among friends, hurting due to no argument and uncertainty.",
+        "keyword_groups": [
+          [
+            "ghosting",
+            "ghosted",
+            "ignoring",
+            "stop replying",
+            "dating"
+          ],
+          [
+            "friends",
+            "argument",
+            "disagreement",
+            "uncertainty",
+            "uncertain",
+            "no response"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0011-4e1f2c",
+          "s-0020-6e909f"
+        ],
+        "evidence_start": 32.68,
+        "evidence_end": 109.41
+      },
+      {
+        "id": "kp-2",
+        "order": 2,
+        "title_zh": "听众 Steph 被夫妇突然断联的亲身经历",
+        "cue_zh": "描述曾帮她适应新国家的夫妇突然不理她，她感到羞耻、脆弱，多年后仍挥之不去。",
+        "cue_en": "Steph felt shame and exposed after a helpful couple ghosted her; it still sticks with her.",
+        "keyword_groups": [
+          [
+            "steph",
+            "couple",
+            "new country",
+            "settle"
+          ],
+          [
+            "shame",
+            "exposed",
+            "vulnerable",
+            "unprotected",
+            "sticks with",
+            "put it down to",
+            "upset"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0023-05a861",
+          "s-0025-01f507",
+          "s-0026-fa1d23",
+          "s-0031-ba3b0a"
+        ],
+        "evidence_start": 120.65,
+        "evidence_end": 174.55
+      },
+      {
+        "id": "kp-3",
+        "order": 3,
+        "title_zh": "施联者觉得断联「更安全」的动因",
+        "cue_zh": "提到研究者 Jilly Friedman 解释若担心对方情绪或肢体爆发（lash out），保持距离避免正面冲突看似更安全。",
+        "cue_en": "Jilly explains some see ghosting as safer to avoid someone lashing out when in their path.",
+        "keyword_groups": [
+          [
+            "jilly",
+            "safer",
+            "conflict",
+            "distance"
+          ],
+          [
+            "lash out",
+            "angry",
+            "emotionally",
+            "physically",
+            "in their path",
+            "confront"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0039-65ed83",
+          "s-0040-7ed931",
+          "s-0041-753af9"
+        ],
+        "evidence_start": 218.25,
+        "evidence_end": 237.15
+      },
+      {
+        "id": "kp-4",
+        "order": 4,
+        "title_zh": "直接拒绝比冷暴力失联恢复更快",
+        "cue_zh": "指出冷暴力带来的不确定性比被直接拒绝更折磨人，人们面对坦诚拒绝时恢复得更快。",
+        "cue_en": "People recover more quickly from direct rejection than from the uncertainty of ghosting.",
+        "keyword_groups": [
+          [
+            "direct",
+            "directly rejected",
+            "rejection",
+            "open rejection"
+          ],
+          [
+            "recover",
+            "quicker",
+            "faster",
+            "uncertainty",
+            "more upsetting"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0050-fe1586",
+          "s-0053-fd7d25"
+        ],
+        "evidence_start": 276.61,
+        "evidence_end": 295.97
+      },
+      {
+        "id": "kp-5",
+        "order": 5,
+        "title_zh": "问答结论：25% 的人首次约会前即遭遇断联",
+        "cue_zh": "补充节目结尾揭晓的数据：四分之一（25%）的人在第一次约会尚未开始前就被 ghosted 过。",
+        "cue_en": "25% of people experienced ghosting even before a first date.",
+        "keyword_groups": [
+          [
+            "25%",
+            "25 percent",
+            "quarter"
+          ],
+          [
+            "first date",
+            "before the first date",
+            "ghosting",
+            "experienced"
+          ]
+        ],
+        "min_groups_full": 2,
+        "evidence_sentence_ids": [
+          "s-0059-379f25"
+        ],
+        "evidence_start": 317.25,
+        "evidence_end": 323.33
+      }
+    ],
+    "target_vocab": [
+      {
+        "term": "ghosting",
+        "meaning_zh": "突然断联；冷暴力失联",
+        "variants": [
+          "ghosting",
+          "ghost",
+          "ghosted"
+        ]
+      },
+      {
+        "term": "exposed",
+        "meaning_zh": "脆弱无助的；毫无防备的",
+        "variants": [
+          "exposed"
+        ]
+      },
+      {
+        "term": "put it down to",
+        "meaning_zh": "将某事归因于",
+        "variants": [
+          "put it down to",
+          "put something down to"
+        ]
+      },
+      {
+        "term": "sticks with you",
+        "meaning_zh": "挥之不去；一直铭记",
+        "variants": [
+          "sticks with",
+          "stick with"
+        ]
+      },
+      {
+        "term": "lash out",
+        "meaning_zh": "突然发怒攻击（言语或肢体）",
+        "variants": [
+          "lash out",
+          "lashed out",
+          "lashing out"
+        ]
+      },
+      {
+        "term": "in someone's path",
+        "meaning_zh": "正面面对/对抗某人",
+        "variants": [
+          "in their path",
+          "in someone's path",
+          "in his path"
+        ]
+      }
+    ],
+    "model_summary_en": "This episode discusses ghosting—suddenly cutting off all contact without explanation. Although especially common on dating apps, ghosting can also happen between friends, and it hurts deeply because there is no obvious argument or disagreement, leaving the other person trapped in uncertainty. Listener Steph recalls being abruptly ignored by a couple who had helped her settle into a new country; she felt shame and emotionally exposed, and although she tries to put it down to life happening, the experience still sticks with her years later. Researcher Jilly Friedman notes that some people view ghosting as a safer option when they fear conflict or worry that someone might lash out if confronted directly in their path. However, studies suggest that people actually recover faster from direct rejection than from ghosting. Finally, 25% of people have experienced ghosting even before a first date.",
+    "model_summary_zh": "本期节目讨论了“冷暴力断联（ghosting）”——即毫无解释地突然中断联系。尽管它常见于约会软件，但在朋友间也会发生；由于没有明显争吵，被断联者长期陷于不确定感中而倍感痛苦。听众 Steph 分享了被曾帮助她适应新国家的夫妇突然拉黑冷落的经历，她感到羞耻与无助，虽然努力将其归因于人生常态，但多年后依然挥之不去。研究者 Jilly Friedman 解释，有些人害怕正面冲突或担心对方情绪/肢体爆发，因此把保持距离视作更安全的选择。但研究也证实，直接拒绝比冷暴力更容易让人走出来；此外，约 25% 的人在第一次约会前就遭遇过 ghosting。",
+    "created_at": "2026-12-30T07:50:00+00:00"
+  },
+  "last_result": null,
+  "history_count": 0
+}

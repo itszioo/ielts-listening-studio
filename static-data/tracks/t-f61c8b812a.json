@@ -1,0 +1,2269 @@
+{
+  "id": "t-f61c8b812a",
+  "title": "The future of Vietnam’s coffee",
+  "collection": "BBC 6 Minute English",
+  "accent": "",
+  "filename": "t-f61c8b812a.mp3",
+  "original_filename": "The future of Vietnam’s coffee.mp3",
+  "source_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psghlz.mp3",
+  "duration": 400.588,
+  "model": "large-v3-turbo",
+  "device_used": "cuda (float16)",
+  "difficulty": {
+    "version": 2,
+    "cefr": "B2",
+    "score": 44.2,
+    "ielts_band": "6.0–6.5",
+    "wpm": 171.0,
+    "avg_sentence_words": 11.4,
+    "advanced_vocab_ratio": 5.3,
+    "lexical_diversity": 0.799,
+    "sentence_distribution": {
+      "A2": 30,
+      "B1": 44,
+      "B2": 13,
+      "C1": 0,
+      "C2": 0
+    },
+    "summary": "语速适中偏快（171 词/分），以日常高频词为主，整体约 B2（参考雅思 6.0–6.5）。"
+  },
+  "ads_analyzed": true,
+  "completed": false,
+  "completed_at": null,
+  "created_at": "2026-12-29T11:17:32.709801+00:00",
+  "updated_at": "2026-12-30T07:43:45.036861+00:00",
+  "sentences": [
+    {
+      "id": "s-0001-aff125",
+      "start": 0.0,
+      "end": 3.52,
+      "text": "Hello and welcome to 6 Minute English from BBC Learning English.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0002-9b8be3",
+      "start": 3.76,
+      "end": 4.34,
+      "text": "I'm Georgie.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0003-37e4aa",
+      "start": 4.54,
+      "end": 5.1,
+      "text": "And I'm Neil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0004-05e03d",
+      "start": 5.3,
+      "end": 8.88,
+      "text": "And did you know we now make a video version of this podcast?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0005-915b4e",
+      "start": 9.1,
+      "end": 12.88,
+      "text": "You can find it at our website bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0006-ec7e0b",
+      "start": 15.85,
+      "end": 21.75,
+      "text": "Neil, from our time in the office I know you're a big coffee drinker, but could you live without it?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0007-734a1c",
+      "start": 22.01,
+      "end": 23.39,
+      "text": "Oh, that's hard.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0008-0fa7cc",
+      "start": 23.59,
+      "end": 27.15,
+      "text": "I could, of course, live without it, but I don't want to.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0009-92b9f7",
+      "start": 27.29,
+      "end": 28.69,
+      "text": "My life would be worse.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0010-0df7df",
+      "start": 28.69,
+      "end": 30.77,
+      "text": "I need two cups a day.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0011-164faf",
+      "start": 30.77,
+      "end": 32.07,
+      "text": "Mmm, me too.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0012-4f536b",
+      "start": 32.25,
+      "end": 35.21,
+      "text": "Two cups a day, sometimes three if I really need it.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0013-e8980a",
+      "start": 35.53,
+      "end": 39.59,
+      "text": "Well, today on 6 Minute English, we're talking about Vietnamese coffee.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0014-4c53b6",
+      "start": 39.89,
+      "end": 45.41,
+      "text": "Vietnam is a nation that likes to drink coffee, and it also exports coffee around the world.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0015-0e1e5d",
+      "start": 45.61,
+      "end": 50.61,
+      "text": "But climate change is impacting coffee growers and could change the global coffee industry.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0016-5d51fc",
+      "start": 50.99,
+      "end": 57.61,
+      "text": "Today on 6 Minute English, we'll be talking about this and asking, will Vietnamese coffee beat climate change?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0017-67f8e0",
+      "start": 58.39,
+      "end": 60.59,
+      "text": "Okay, Neil, let's start with a quiz question.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0018-ca3735",
+      "start": 60.77,
+      "end": 64.25,
+      "text": "Vietnam is a big exporter of coffee, as we've mentioned.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0019-2dd448",
+      "start": 64.25,
+      "end": 69.19,
+      "text": "But how many people in Vietnam are estimated to work in the coffee industry?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0020-9d87a9",
+      "start": 69.51,
+      "end": 75.35,
+      "text": "Is it a. 500,000, b. 1 million, or c. 2.5 million?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0021-85b774",
+      "start": 75.59,
+      "end": 81.55,
+      "text": "Well, Vietnam has quite a big population, I think, so I'll say b. 1 million.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0022-8fee0e",
+      "start": 81.55,
+      "end": 84.79,
+      "text": "Okay, well, we'll find out the answer at the end of the programme.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0023-c5cb35",
+      "start": 85.07,
+      "end": 88.67,
+      "text": "So, Georgie, how important is coffee to Vietnam?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0024-e99d7c",
+      "start": 89.13,
+      "end": 91.49,
+      "text": "Well, it is a big part of the economy.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0025-4df8d4",
+      "start": 91.99,
+      "end": 97.19,
+      "text": "Vietnamese coffee is exported around the world, but it's also part of daily lives.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0026-47fefb",
+      "start": 97.19,
+      "end": 102.93,
+      "text": "Anyone who's been to Vietnam will have seen that coffee shops are very common in Vietnam's cities.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0027-88bc9f",
+      "start": 103.27,
+      "end": 108.27,
+      "text": "And Vietnamese people drink a lot of coffee, as well as exporting it to other countries.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0028-f0025d",
+      "start": 108.77,
+      "end": 111.37,
+      "text": "Sen Nguyen is a BBC journalist from Vietnam.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0029-91995e",
+      "start": 111.71,
+      "end": 117.93,
+      "text": "She shared her own coffee habits with Mariko Ooi, host of BBC World Service podcast Asia Specific.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0030-ba35fb",
+      "start": 118.56,
+      "end": 121.76,
+      "text": "Sen, you told me before that you can't function without coffee.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0031-6a5d2f",
+      "start": 121.76,
+      "end": 124.28,
+      "text": "So, fess up, how many cups have you had today?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0032-d099ad",
+      "start": 125.58,
+      "end": 126.34,
+      "text": "Bust it.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0033-c684d1",
+      "start": 126.42,
+      "end": 127.48,
+      "text": "This is my third one.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0034-45ca95",
+      "start": 129.06,
+      "end": 132.64,
+      "text": "I love that's our Asia -specific mug, though.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0035-9f2e68",
+      "start": 133.7,
+      "end": 140.94,
+      "text": "Mariko says that Sen admits she can't function without coffee, meaning she can't work effectively without the drink.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0036-fc4c58",
+      "start": 141.3,
+      "end": 146.52,
+      "text": "Yes, Mariko asks Sen to fess up about how many cups of coffee she's had to drink.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0037-d3342c",
+      "start": 146.84,
+      "end": 151.28,
+      "text": "Fess up is an informal way to ask someone to admit or confess something.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0038-15a193",
+      "start": 151.78,
+      "end": 153.48,
+      "text": "Sen replies, busted.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0039-136b8d",
+      "start": 153.78,
+      "end": 159.66,
+      "text": "If you're busted, you're discovered doing something you shouldn't be doing or something you've tried to hide.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0040-37177c",
+      "start": 160.08,
+      "end": 160.52,
+      "text": "Right.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0041-3a5267",
+      "start": 160.74,
+      "end": 163.58,
+      "text": "Sen admits she's already had three cups of coffee.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0042-d85b7c",
+      "start": 163.82,
+      "end": 165.44,
+      "text": "That's even more than you drink, Neil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0043-7c2bd1",
+      "start": 166.83,
+      "end": 168.21,
+      "text": "Three cups of coffee.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0044-053cb5",
+      "start": 168.21,
+      "end": 171.81,
+      "text": "I think I would never sleep again if I had three cups.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0045-ffd71f",
+      "start": 171.81,
+      "end": 181.11,
+      "text": "Now, Vietnam is the second biggest exporter of coffee in the world, after Brazil, but they export a different kind of coffee, don't they?",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0046-684fdc",
+      "start": 181.39,
+      "end": 182.41,
+      "text": "Yes, that's right.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0047-5e0aa0",
+      "start": 182.49,
+      "end": 188.03,
+      "text": "Brazil produces Arabica beans, whereas Vietnam is famous for Robusta coffee beans.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0048-093503",
+      "start": 188.37,
+      "end": 194.67,
+      "text": "Arabica coffee is often preferred in places like the UK because it's sweeter and less bitter than Robusta.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0049-f8c159",
+      "start": 195.59,
+      "end": 199.43,
+      "text": "And climate change is having an impact on the production of coffee.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0050-3a6f16",
+      "start": 199.69,
+      "end": 203.41,
+      "text": "Could we see a change in the types of coffee that we drink around the world?",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0051-5180a1",
+      "start": 203.41,
+      "end": 204.09,
+      "text": "Yes.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0052-ca800d",
+      "start": 204.29,
+      "end": 208.75,
+      "text": "So another difference between Robusta and Arabica beans is the climate they prefer.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0053-bf1f96",
+      "start": 209.47,
+      "end": 213.05,
+      "text": "Arabica plants prefer to be in cooler climates at higher altitudes.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0054-5ae56f",
+      "start": 213.05,
+      "end": 218.63,
+      "text": "And as global average temperatures increase, it's becoming more difficult to grow Arabica coffee.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0055-66eb23",
+      "start": 218.63,
+      "end": 223.57,
+      "text": "So could we in the future end up drinking more Vietnamese Robusta coffee?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0056-d0d2ac",
+      "start": 223.77,
+      "end": 225.09,
+      "text": "Yes, perhaps.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0057-d6f82a",
+      "start": 225.51,
+      "end": 230.11,
+      "text": "As Arabica becomes harder to grow, it's likely to become more expensive.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0058-d8c50c",
+      "start": 230.11,
+      "end": 234.81,
+      "text": "So Robusta coffee is another option, or blends of Arabica and Robusta.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0059-01f9fe",
+      "start": 235.31,
+      "end": 239.77,
+      "text": "But Vietnamese coffee growers are experiencing the impact of climate change too.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0060-1ac615",
+      "start": 239.99,
+      "end": 244.71,
+      "text": "So let's hear more from Sen Nguyen on BBC World Service podcast Asia Specific.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0061-46c031",
+      "start": 245.49,
+      "end": 253.35,
+      "text": "My experience interviewing and working and talking to farmers in southern Vietnam is that they don't often use that word.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0062-b4b924",
+      "start": 253.71,
+      "end": 255.07,
+      "text": "They don't use the word climate change.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0063-fd2b6d",
+      "start": 255.41,
+      "end": 263.67,
+      "text": "They would describe the weather patterns have been more erratic, rain has been coming to go, the heat has been unbearable over the years.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0064-2c02f7",
+      "start": 263.81,
+      "end": 270.41,
+      "text": "And the point I'm trying to make here is that climate change is affecting them, but they might not see it as that word or through that frame of mind,",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0065-41064d",
+      "start": 270.47,
+      "end": 271.85,
+      "text": "but they see it from their working experience.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0066-8541fc",
+      "start": 271.85,
+      "end": 279.81,
+      "text": "Sen Nguyen explains that coffee farmers report weather patterns being more erratic, meaning unpredictable and changing often.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0067-7609e7",
+      "start": 280.13,
+      "end": 287.17,
+      "text": "Coffee farmers have also been describing the heat as unbearable, meaning extremely difficult or painful to experience.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0068-a11476",
+      "start": 287.55,
+      "end": 294.17,
+      "text": "Despite this extreme weather, Sen says farmers don't see these difficulties with a climate change frame of mind.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0069-304bd9",
+      "start": 294.33,
+      "end": 297.93,
+      "text": "A frame of mind is a perspective, way of thinking or a mood.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0070-2db79c",
+      "start": 297.93,
+      "end": 308.65,
+      "text": "So climate change and extreme weather are impacting Vietnamese coffee farmers, but they're focused more on the specific weather they're experiencing rather than the global change in temperatures.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0071-bacb7b",
+      "start": 309.05,
+      "end": 316.43,
+      "text": "Whilst climate change is a bigger worry for Arabica coffee growers, it's impacting farmers growing robuster coffee in Vietnam too.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0072-8beed1",
+      "start": 317.28,
+      "end": 321.66,
+      "text": "I think, Georgie, it's time now for the answer to the quiz question you asked earlier.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0073-5b64c2",
+      "start": 321.66,
+      "end": 326.02,
+      "text": "Yes, I asked you how many people work in the coffee industry in Vietnam.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0074-4f579a",
+      "start": 326.34,
+      "end": 330.5,
+      "text": "Yeah, and I guessed B, a million people.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0075-9c32c0",
+      "start": 330.64,
+      "end": 331.12,
+      "text": "Was I right?",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0076-303f9a",
+      "start": 331.66,
+      "end": 333.14,
+      "text": "Unfortunately not, Neil.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0077-7cc943",
+      "start": 333.3,
+      "end": 336.54,
+      "text": "No, the correct answer was C, 2.5 million.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0078-c4aa60",
+      "start": 336.86,
+      "end": 337.88,
+      "text": "Wow, that's loads.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0079-7a4f31",
+      "start": 338.72,
+      "end": 346.48,
+      "text": "OK, it's time to recap the vocabulary we learned in this programme, starting with the verb function, which means work effectively.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0080-a8c47e",
+      "start": 346.9,
+      "end": 351.16,
+      "text": "Fess up is an informal expression, meaning admit or confess something.",
+      "cefr": "B2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0081-17b115",
+      "start": 351.16,
+      "end": 355.72,
+      "text": "Busted means discovered doing something you shouldn't be or that you were hiding.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0082-69bd40",
+      "start": 356.3,
+      "end": 359.46,
+      "text": "Erratic means unpredictable and changing often.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0083-9eb106",
+      "start": 360.18,
+      "end": 363.82,
+      "text": "Unbearable means extremely difficult or painful to experience.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0084-9c85fe",
+      "start": 364.22,
+      "end": 368.16,
+      "text": "And a frame of mind is a way of thinking, perspective or mood.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0085-b0aaad",
+      "start": 368.48,
+      "end": 375.66,
+      "text": "Once again, our six minutes are up, but you can test yourself with the worksheet on our website, bbclearningenglish.com.",
+      "cefr": "B1",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0086-26b0c7",
+      "start": 375.8,
+      "end": 377.64,
+      "text": "Thanks for joining us and goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0087-80d61e",
+      "start": 377.84,
+      "end": 378.1,
+      "text": "Goodbye.",
+      "cefr": "A2",
+      "is_ad": false,
+      "ad_reason": "",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0088-e4d73e",
+      "start": 378.1,
+      "end": 380.04,
+      "text": "Got another six minutes?",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0089-dbb187",
+      "start": 380.06,
+      "end": 383.0,
+      "text": "We have lots more to help you with your English.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0090-c56bb8",
+      "start": 383.26,
+      "end": 387.54,
+      "text": "Try Real Easy English to learn from natural English conversations.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0091-2c9c84",
+      "start": 387.92,
+      "end": 392.02,
+      "text": "Or learn some English from the biggest news stories from around the world.",
+      "cefr": "B1",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0092-2ff2b5",
+      "start": 392.32,
+      "end": 396.72,
+      "text": "Search BBC Learning English in your podcast app to find our other programmes.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    },
+    {
+      "id": "s-0093-084bab",
+      "start": 396.72,
+      "end": 400.4,
+      "text": "Or find much more at bbclearningenglish.com.",
+      "cefr": "A2",
+      "is_ad": true,
+      "ad_reason": "片尾广告/推广",
+      "starred": false,
+      "note": "",
+      "annotations": [],
+      "dictation": {
+        "user_text": "",
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false
+      },
+      "cloze": {
+        "accuracy": null,
+        "attempted": false,
+        "is_wrong": false,
+        "wrong_words": []
+      }
+    }
+  ]
+}
